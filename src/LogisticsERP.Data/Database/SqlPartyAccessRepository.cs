@@ -1,0 +1,32 @@
+using Microsoft.EntityFrameworkCore;
+using System.Data;
+using System.Text.Json;
+using LogisticsERP.Application.Assignments;
+using LogisticsERP.Application.Collections;
+using LogisticsERP.Application.Delivery;
+using LogisticsERP.Application.PartyAccess;
+using LogisticsERP.Application.ShippingFees;
+using Microsoft.Data.SqlClient;
+namespace LogisticsERP.Data.Database;
+public sealed class SqlPartyAccessRepository(string connectionString, LogisticsERP.Application.BranchAccess.BranchAccessContext? branchScope = null):IPartyAccessRepository {
+ static readonly JsonSerializerOptions Json=new(JsonSerializerDefaults.Web);
+ static SqlCommand Cmd(SqlConnection c,string proc,params(string,object?)[] args){var q=new SqlCommand(proc,c){CommandType=CommandType.StoredProcedure,CommandTimeout=60};foreach(var a in args){if(a.Item1=="@ExpectedVersion")q.Parameters.Add(a.Item1,SqlDbType.Binary,8).Value=a.Item2??DBNull.Value;else q.Parameters.AddWithValue(a.Item1,a.Item2??DBNull.Value);}return q;}
+ static string Tag(byte[] value)=>"\""+Convert.ToHexString(value)+"\"";
+ static bool Money(decimal n)=>n>0&&n<=9999999999999999.99m&&decimal.Round(n,2)==n;
+ static PartyAccessResult Error(SqlException e)=>new((e.Number%10) switch{0=>404,1=>400,3=>412,4=>403,_=>409},Error:e.Message);
+ static bool Expected(SqlException e)=>e.Number is >=60600 and <=60604 or >=59700 and <=59703 or >=59800 and <=59803 or >=59900 and <=59913 or >=60100 and <=60103 or >=60400 and <=60403;
+ static async Task<PartyAccessResult> Reply(SqlCommand q,int status,CancellationToken ct){await using var r=await q.ExecuteReaderAsync(ct);PartyAccessResult? result=null;do{if(r.FieldCount>0&&r.GetName(0)=="Json"&&await r.ReadAsync(ct)){result=new(status,JsonSerializer.Deserialize<JsonElement>(r.GetString(0)),Tag:r.FieldCount>1&&!r.IsDBNull(1)?Tag((byte[])r[1]):null,Replayed:r.FieldCount>2&&!r.IsDBNull(2)&&r.GetBoolean(2));}}while(await r.NextResultAsync(ct));return result is null?new(404,Error:"Record not found"):result with{Status=result.Replayed?200:status};}
+ public async Task<PartyAccessScope?> ScopePartyAccessAsync(long company,long user,CancellationToken ct){await using var dataContext = LogisticsErpDbContext.Create(connectionString); var c = (SqlConnection)dataContext.Database.GetDbConnection();await BranchSqlContext.Open(c,ct,branchScope);await using var q=Cmd(c,"sec.usp_ApiPartyScope_Read",("@CompanyID",company),("@UserID",user));await using var r=await q.ExecuteReaderAsync(ct);return await r.ReadAsync(ct)?new(r.GetInt64(0),r.GetInt64(1),r.GetString(2),r.GetInt64(3),r.GetBoolean(4),r.GetBoolean(5),Tag((byte[])r[6])):null;}
+ public async Task<PartyAccessResult> AdminPartyAccessAsync(long company,long actor,long user,PartyBindingRequest? req,bool? active,string? tag,CancellationToken ct){if(user<=0||req is not null&&(req.PartyType is not("COURIER" or "AGENT" or "MERCHANT")||req.PartyId<=0))return new(400,Error:"Invalid party binding");if(active is not null){if(string.IsNullOrWhiteSpace(tag))return new(428,Error:"Binding If-Match required");if(!System.Text.RegularExpressions.Regex.IsMatch(tag,"^\"[0-9a-fA-F]{16}\"$"))return new(400,Error:"Invalid binding ETag");}try{await using var dataContext = LogisticsErpDbContext.Create(connectionString); var c = (SqlConnection)dataContext.Database.GetDbConnection();await BranchSqlContext.Open(c,ct,branchScope);await using var q=Cmd(c,"sec.usp_ApiPartyBinding_Admin",("@CompanyID",company),("@ActorID",actor),("@UserID",user),("@PartyType",req?.PartyType),("@PartyID",req?.PartyId),("@IsActive",active),("@ExpectedVersion",active is null?null:Convert.FromHexString(tag![1..^1])));return await Reply(q,req is not null?201:200,ct);}catch(SqlException e)when(Expected(e)){return Error(e);}}
+ public async Task<PartyAccessResult> GetPartyAccessAsync(long company,long actor,string kind,long? id,int page,int pageSize,CancellationToken ct){if(id is <=0||page<1||pageSize is <1 or >100)return new(400,Error:"Invalid ID or paging");try{await using var dataContext = LogisticsErpDbContext.Create(connectionString); var c = (SqlConnection)dataContext.Database.GetDbConnection();await BranchSqlContext.Open(c,ct,branchScope);await using var q=Cmd(c,"ops.usp_ApiPartyPortal_Read",("@CompanyID",company),("@ActorID",actor),("@Kind",kind),("@ID",id),("@Page",page),("@PageSize",pageSize));return await Reply(q,200,ct);}catch(SqlException e)when(Expected(e)){return Error(e);}}
+ public async Task<PartyAccessResult> MutatePartyAccessAsync(long company,long actor,string action,long id,object? body,string? tag,CancellationToken ct){
+ if(id<0)return new(400,Error:"Invalid ID");if(action!="HANDOVER_CREATE"){if(string.IsNullOrWhiteSpace(tag))return new(428,Error:"If-Match required");if(!System.Text.RegularExpressions.Regex.IsMatch(tag,"^\"[0-9a-fA-F]{16}\"$"))return new(400,Error:"Invalid ETag");}
+ bool invalid=body switch{CollectionRequest x=>!Money(x.Amount)||x.DeliveryAttemptId<=0||x.RequestId==Guid.Empty||x.ReferenceNo?.Length>100,ShippingFeeRequest x=>!Money(x.Amount)||x.RequestId==Guid.Empty||x.ReferenceNo?.Length>100,DeliveryAttemptRequest x=>string.IsNullOrWhiteSpace(x.ResultCode)||x.ResultCode.Length>40||x.ReceiverName?.Length>200||x.Notes?.Length>1000||x.ResultCode=="DELIVERED"&&string.IsNullOrWhiteSpace(x.ReceiverName)||x.ResultCode!="DELIVERED"&&(string.IsNullOrWhiteSpace(x.Notes)||x.ReceiverName is not null)||x.ScheduledAt is not null&&(x.ResultCode!="RESCHEDULE"||x.ScheduledAt<=DateTimeOffset.UtcNow),MyHandoverRequest x=>x.RequestId==Guid.Empty||x.BranchId<=0||x.Lines is null||x.Lines.Count+(x.ShippingFeeLines?.Count??0) is <1 or >500||x.Lines.Any(l=>l is null||l.CollectionId<=0||!Money(l.Amount))||(x.ShippingFeeLines?.Any(l=>l is null||l.ShippingFeeCollectionId<=0||!Money(l.Amount))??false),_=>false};if(invalid)return new(400,Error:"Invalid operation fields");
+ try{await using var dataContext = LogisticsErpDbContext.Create(connectionString); var c = (SqlConnection)dataContext.Database.GetDbConnection();await BranchSqlContext.Open(c,ct,branchScope);await using var q=Cmd(c,"ops.usp_ApiPartyPortal_Mutate",("@CompanyID",company),("@ActorID",actor),("@ID",id),("@Action",action),("@Payload",body is null?"{}":JsonSerializer.Serialize(body,Json)),("@ExpectedVersion",action=="HANDOVER_CREATE"?null:Convert.FromHexString(tag![1..^1])));return await Reply(q,action is "ATTEMPT" or "COLLECT" or "FEE" or "HANDOVER_CREATE"?201:200,ct);}catch(SqlException e)when(Expected(e)){return Error(e);}
+ }
+}
+
+
+
+
+

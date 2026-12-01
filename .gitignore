@@ -1,0 +1,36 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+.env
+.env.*
+!*.example
+TestResults/
+
+# Local encrypted login credentials
+/tests/local-access/
+
+# Generated outputs and local credentials
+**/node_modules/
+**/.angular/
+**/dist/
+**/test-results/
+**/playwright-report/
+**/screenshots/
+**/Evidence/
+**/evidence/
+**/validation/
+**/results/
+/backups/
+*.log
+*.trx
+*.bak
+*.mdf
+*.ldf
+*.credential.xml
+*.pfx
+*.p12
+*.pem
+*.key

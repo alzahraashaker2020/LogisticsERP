@@ -1,0 +1,20 @@
+using Microsoft.EntityFrameworkCore;
+using System.Data;
+using System.Text.Json;
+using LogisticsERP.Application.PostDeliveryReturns;
+using Microsoft.Data.SqlClient;
+namespace LogisticsERP.Data.Database;
+public sealed class SqlPostReturnRepository(string connectionString, LogisticsERP.Application.BranchAccess.BranchAccessContext? branchScope = null):IPostReturnRepository {
+ static SqlCommand Cmd(SqlConnection c,string proc,params(string,object?)[] args){var q=new SqlCommand(proc,c){CommandType=CommandType.StoredProcedure,CommandTimeout=60};foreach(var a in args)q.Parameters.AddWithValue(a.Item1,a.Item2??DBNull.Value);return q;}
+ public async Task<PostReturnResult> GetPostReturnAsync(long company,long shipment,long? id,CancellationToken ct){if(shipment<=0||id<=0)return new(400,Error:"Invalid ID");await using var dataContext = LogisticsErpDbContext.Create(connectionString); var c = (SqlConnection)dataContext.Database.GetDbConnection();await BranchSqlContext.Open(c,ct,branchScope);await using var q=Cmd(c,"ops.usp_ApiPostReturn_Read",("@CompanyID",company),("@ShipmentID",shipment),("@ReturnID",id));await using var r=await q.ExecuteReaderAsync(ct);if(!await r.ReadAsync(ct))return new(404,Error:"Shipment or return not found");return new(200,JsonSerializer.Deserialize<JsonElement>(r.GetString(0)),Tag:"\""+Convert.ToHexString((byte[])r[1])+"\"");}
+ public async Task<PostReturnResult> MutatePostReturnAsync(long company,long actor,long shipment,long? id,string action,PostReturnRequest? request,PostReturnAction? detail,CustomerRefundRequest? refund,string? tag,CancellationToken ct){
+ if(shipment<=0||id<=0)return new(400,Error:"Invalid ID");if(string.IsNullOrWhiteSpace(tag))return new(428,Error:"Shipment If-Match required");if(!System.Text.RegularExpressions.Regex.IsMatch(tag,"^\"[0-9a-fA-F]{16}\"$"))return new(400,Error:"Invalid ETag");
+ if(action=="REQUEST"&&(request is null||string.IsNullOrWhiteSpace(request.ReasonCode)||request.ReasonCode.Trim().Length>50||string.IsNullOrWhiteSpace(request.Notes)||request.Notes.Trim().Length>1000))return new(400,Error:"Reason and notes required");
+ if(detail?.Notes?.Length>1000||(action is "REJECT" or "CANCEL" or "CANCEL_PICKUP"&&string.IsNullOrWhiteSpace(detail?.Notes))||(action=="ASSIGN"&&(detail?.HolderType is not("COURIER" or "AGENT")||detail.HolderId is null or <=0))||(action=="RECEIVE"&&(detail?.WarehouseId is null or <=0)))return new(400,Error:"Invalid return action fields");
+ if(action=="REFUND"&&(refund is null||refund.RequestId==Guid.Empty||refund.Amount<=0||refund.Amount>9999999999999999.99m||decimal.Round(refund.Amount,2)!=refund.Amount||refund.Method is not("CASH" or "BANK_TRANSFER")||string.IsNullOrWhiteSpace(refund.Reference)||refund.Reference.Trim().Length>100))return new(400,Error:"Invalid refund amount, method, reference or key");
+ try{await using var dataContext = LogisticsErpDbContext.Create(connectionString); var c = (SqlConnection)dataContext.Database.GetDbConnection();await BranchSqlContext.Open(c,ct,branchScope);await using var q=Cmd(c,"ops.usp_ApiPostReturn_Mutate",("@CompanyID",company),("@ActorID",actor),("@ShipmentID",shipment),("@ReturnID",id),("@ExpectedVersion",Convert.FromHexString(tag[1..^1])),("@Action",action),("@ReasonCode",request?.ReasonCode.Trim()),("@Notes",request?.Notes.Trim()??detail?.Notes?.Trim()),("@HolderType",detail?.HolderType),("@HolderID",detail?.HolderId),("@WarehouseID",detail?.WarehouseId),("@RequestID",refund?.RequestId),("@Method",refund?.Method),("@Reference",refund?.Reference.Trim()));var p=q.Parameters.Add("@Amount",SqlDbType.Decimal);p.Precision=18;p.Scale=2;p.Value=(object?)refund?.Amount??DBNull.Value;long resultId;bool replay;await using(var r=await q.ExecuteReaderAsync(ct)){await r.ReadAsync(ct);resultId=r.GetInt64(0);replay=r.GetBoolean(1);}return (await GetPostReturnAsync(company,shipment,resultId,ct)) with{Status=action=="REQUEST"&&!replay?201:200,Replayed=replay};}
+ catch(SqlException e)when(e.Number is >=60400 and <=60403 or >=60100 and <=60103 or >=60200 and <=60203){return new((e.Number%10) switch{0=>404,1=>400,3=>412,_=>409},Error:e.Message);}
+ }
+}
+
+

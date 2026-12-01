@@ -1,0 +1,24 @@
+import {execFileSync} from 'node:child_process';
+import {resolve} from 'node:path';
+import {test,expect,openNavigationSections} from './api-test';
+test.skip(process.env['ERP_OPERATIONS_TESTMODE']!=='YES','Isolated pricing Excel harness only');
+test('three pricing pages download dropdown templates, verify, partially save, correct rejected rows, skip reuploads and update future prices',async({page,request},info)=>{
+ const companyId=Number(process.env['ERP_OP_COMPANY']);const login=await request.post('/api/v1/auth/login',{data:{companyId,username:process.env['ERP_OP_USERNAME'],password:process.env['ERP_OP_PASSWORD']}});expect(login.status()).toBe(200);const tokens=await login.json(),headers={Authorization:'Bearer '+tokens.accessToken};
+ try {
+  expect((await(await request.get('/api/v1/system/database-readiness',{headers})).json()).database).toBe('LogisticsERP_UpgradeValidation');
+  const owners:Record<string,number>={};for(const kind of ['merchants','agents']){const r=await request.post('/api/v1/parties/'+kind,{headers,data:{code:'EX-'+kind,name:'Excel '+kind}});expect(r.status()).toBe(201);owners[kind]=(await r.json()).id;}
+  await page.goto('/login');await page.getByLabel('رقم الشركة',{exact:true}).fill(String(companyId));await page.getByLabel('اسم المستخدم',{exact:true}).fill(process.env['ERP_OP_USERNAME']!);await page.getByLabel('كلمة المرور',{exact:true}).fill(process.env['ERP_OP_PASSWORD']!);await page.getByRole('button',{name:'تسجيل الدخول',exact:true}).click();await openNavigationSections(page);
+  const download=async(name:string,target:string)=>{const event=page.waitForEvent('download');await page.getByRole('button',{name,exact:true}).click();await(await event).saveAs(target);};
+  const edit=(source:string,target:string,mode:string)=>execFileSync(process.env['ERP_TEST_PYTHON']!,[resolve('e2e/pricing-workbook-fixture.py'),source,target,mode,process.env['ERP_OP_GOV_CODE']!]);
+  const verify=async(file:string)=>{await page.getByLabel('ملف أسعار Excel',{exact:true}).setInputFiles(file);await page.getByRole('button',{name:'التحقق من ملف الأسعار',exact:true}).click();await expect(page.getByRole('button',{name:'حفظ الصفوف السليمة',exact:true})).toBeEnabled();};
+  for(const [kind,label] of [['merchants','تسعير التاجر'],['agents','تسعير الوكيل'],['couriers','تسعير المندوب']]){
+   await page.locator('aside').getByRole('link',{name:label,exact:true}).click();await expect(page.getByRole('heading',{name:label,exact:true})).toBeVisible();if(kind!=='couriers')await page.getByLabel('الجهة',{exact:true}).selectOption({label:'EX-'+kind+' — Excel '+kind});
+   const original=info.outputPath(kind+'-template.xlsx'),input=info.outputPath(kind+'-input.xlsx');await download('تنزيل قالب أسعار فارغ',original);edit(original,input,'initial');await verify(input);await expect(page.getByRole('status')).toContainText('إضافة 1، تعديل 0، مطابق 0، مرفوض 1');await page.getByRole('button',{name:'حفظ الصفوف السليمة',exact:true}).click();await expect(page.getByText('نتيجة الحفظ:',{exact:false})).toContainText('أضيف 1');
+   const errors=info.outputPath(kind+'-errors.xlsx'),corrected=info.outputPath(kind+'-corrected.xlsx');await download('تنزيل الصفوف غير المحفوظة',errors);edit(errors,corrected,'correct');await verify(corrected);await page.getByRole('button',{name:'حفظ الصفوف السليمة',exact:true}).click();await expect(page.getByText('نتيجة الحفظ:',{exact:false})).toContainText('أضيف 1');
+   const current=info.outputPath(kind+'-current.xlsx');await download('تنزيل قالب الأسعار الحالية',current);await verify(current);await expect(page.getByRole('status')).toContainText('مطابق 2');await page.getByRole('button',{name:'حفظ الصفوف السليمة',exact:true}).click();await expect(page.getByText('نتيجة الحفظ:',{exact:false})).toContainText('مطابق 2');
+   const updated=info.outputPath(kind+'-updated.xlsx');edit(current,updated,'update');await verify(updated);await expect(page.getByRole('status')).toContainText('تعديل 1');await page.getByRole('button',{name:'حفظ الصفوف السليمة',exact:true}).click();await expect(page.getByText('نتيجة الحفظ:',{exact:false})).toContainText('عُدل 1');
+   const url='/api/v1/pricing/'+kind+(kind==='couriers'?'':'/'+owners[kind]);const prices=(await(await request.get(url,{headers})).json()).items;expect(prices).toHaveLength(2);expect(prices.some((p:any)=>p.fee===27.5)).toBe(true);
+  }
+  await page.screenshot({path:'screenshots/pricing-excel-desktop.png',fullPage:true,animations:'disabled'});await page.setViewportSize({width:390,height:844});await expect.poll(()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:'screenshots/pricing-excel-mobile.png',fullPage:true,animations:'disabled'});
+ }finally{await request.post('/api/v1/auth/logout',{headers,data:{refreshToken:tokens.refreshToken}});}
+});

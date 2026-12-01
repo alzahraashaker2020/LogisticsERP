@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+ <PropertyGroup><UserSecretsId>LogisticsERP.Api.Phase2.Local</UserSecretsId></PropertyGroup>
+ <ItemGroup>
+  <ProjectReference Include="../LogisticsERP.Application/LogisticsERP.Application.csproj" />
+  <ProjectReference Include="../LogisticsERP.Data/LogisticsERP.Data.csproj" />
+  <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+  <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.0" />
+ </ItemGroup>
+</Project>

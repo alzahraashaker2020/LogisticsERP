@@ -1,0 +1,31 @@
+import { test, expect, openNavigationSections } from './api-test';
+test.skip(process.env['ERP_OPERATIONS_TESTMODE'] !== 'YES', 'Isolated test harness only.');
+test('shared geography pages browse and download Excel without editing controls', async ({page}) => {
+  const errors: string[] = []; page.on('pageerror', e => errors.push(e.message));
+  await page.goto('/login');
+  await page.getByLabel('رقم الشركة', {exact: true}).fill(process.env['ERP_OP_COMPANY']!);
+  await page.getByLabel('اسم المستخدم', {exact: true}).fill(process.env['ERP_OP_USERNAME']!);
+  await page.getByLabel('كلمة المرور', {exact: true}).fill(process.env['ERP_OP_PASSWORD']!);
+  await page.getByRole('button', {name: 'تسجيل الدخول', exact: true}).click();await openNavigationSections(page);
+  await expect(page.getByRole('heading', {name: 'كل حركة، في مكانها.'})).toBeVisible();
+  await page.locator('aside').getByRole('link', {name: 'المناطق', exact: true}).click();
+  await expect(page.getByRole('heading', {name: 'المناطق', exact: true})).toBeVisible();
+  await page.getByLabel('المحافظة', {exact: true}).selectOption(process.env['ERP_OP_GOV']!);
+  await page.getByRole('button', {name: 'بحث', exact: true}).click();
+  await expect(page.getByText('عدد النتائج: 1', {exact: true})).toBeVisible();
+  await expect(page.locator('tbody')).toContainText('منطقة اختبار الواجهة');
+  expect(await page.locator('input[type=file]').count()).toBe(0);
+  const download = page.waitForEvent('download');
+  await page.getByRole('button', {name: 'تنزيل Excel', exact: true}).click();
+  const file = await download; expect(file.suggestedFilename()).toBe('areas.xlsx');
+  expect(await file.failure()).toBeNull(); await file.saveAs('screenshots/geography-areas.xlsx');
+  await page.screenshot({path: 'screenshots/geography-desktop.png', fullPage: true, animations: 'disabled'});
+  await page.setViewportSize({width: 390, height: 844});
+  await page.screenshot({path: 'screenshots/geography-mobile.png', fullPage: true, animations: 'disabled'});
+  await page.locator('main').getByRole('link', {name: 'المحافظات', exact: true}).click();
+  await expect(page.getByRole('heading', {name: 'المحافظات', exact: true})).toBeVisible();
+  expect(errors).toEqual([]);
+  await page.getByRole('button', {name: 'تسجيل الخروج', exact: true}).click();
+  await expect(page).toHaveURL(/\/login/);
+});
+

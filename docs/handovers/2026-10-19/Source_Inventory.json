@@ -1,0 +1,2382 @@
+[
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/ActionExcelEndpoints.cs",
+    "sha256": "7d29e21bcb3b01ab485fbb915dc1f132de7ea80cd3fd537915bcabf9c106bf2b",
+    "bytes": 3329
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/ApiResponseOperationFilter.cs",
+    "sha256": "08af3fbf58efaeb211c91b523a1270ab371d457ba38f55e0f0bc9fd35b8abaae",
+    "bytes": 1076
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/AssignmentEndpoints.cs",
+    "sha256": "c8bb8c16a3297e1324726e3c8ca593b222268e8a228449f9c48cf1e2e6ebfaa3",
+    "bytes": 2378
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/AuthEndpoints.cs",
+    "sha256": "ca95084f3d5445a9d9765168f9bd552dfdb07b09bdfb993227e3c68ddb5f23aa",
+    "bytes": 4704
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/BranchAccessEndpoints.cs",
+    "sha256": "50b080043bc1d8d9471c77a484d61cb5649536f375f438bfebb61071ac5eccf9",
+    "bytes": 1817
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/CashEndpoints.cs",
+    "sha256": "597fd01359317d93b194bbeaf45b2501f49186693315a78f3033e97eadc6b932",
+    "bytes": 3460
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/CoreConcurrencyOperationFilter.cs",
+    "sha256": "5d4de0c519f15dd238f62cb0caa8e13980c898d0c8472e711265c88632ea35b7",
+    "bytes": 1988
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/CoreEndpoints.cs",
+    "sha256": "ca48d065832ec8dbdd6005b1bcc336d1f6553a86853ad7e85a68f0f8adafe53a",
+    "bytes": 4680
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/CoreManagementEndpoints.cs",
+    "sha256": "f8df360fd577937676d260de9fa7947a359c712b12aca576ffe3b0d7a6370827",
+    "bytes": 3487
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/DeliveryEndpoints.cs",
+    "sha256": "05762d5de907dcb824779cc1d97547e66257bcda17a7047c1d68e060d695eccf",
+    "bytes": 1787
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/DetailedReportingEndpoints.cs",
+    "sha256": "09dc197353f477718725af84f25f9bde62731c8a9a9ef044f24de7705c659530",
+    "bytes": 2648
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/FinanceEndpoints.cs",
+    "sha256": "55eb7ee3efe6ef44e4e8b2cf99c8743e37b13adacebcf63266cf753cdce30fb1",
+    "bytes": 2869
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/MasterDataEndpoints.cs",
+    "sha256": "3b9d7af27d1c6668624162448489b54195a60ee62bb2dd04d65c4fa2a4697793",
+    "bytes": 4947
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/OperationsReportingEndpoints.cs",
+    "sha256": "5742ceddb741ac85dcc1b48b6bd3111c1338acc69735f4125f8a31d548469fc0",
+    "bytes": 2526
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/PartyAccessEndpoints.cs",
+    "sha256": "678790e56a3c89596fb89c7855922bd910e04eb655e4080c5cc9f0e51866323f",
+    "bytes": 5514
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/PartyEndpoints.cs",
+    "sha256": "ca634f8acf211f8378b7abeecfb4f788cffea3c3e41b0cc2877e0b958415ffd9",
+    "bytes": 4556
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/PostReturnEndpoints.cs",
+    "sha256": "a8619d412745c06b4fa03d65c9b31f3c0d4b8834203791f2c1dd5f5a0b2165fc",
+    "bytes": 3174
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/PricingEndpoints.cs",
+    "sha256": "94aa5a75bc4bba42ea43daeca0fe600deeaf4d4f38c1eea032b347562dc175a1",
+    "bytes": 2803
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/PricingImportEndpoints.cs",
+    "sha256": "9ed7e0b9f62c0f943632d3422bc2a66dcc6530c8eac49a9823282b1b76c4aab8",
+    "bytes": 3124
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/ReportingEndpoints.cs",
+    "sha256": "6beed9e242d3debd83d1d562288d67e6999572b1ccee043634bcaff8bddd582a",
+    "bytes": 1648
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/ReturnEndpoints.cs",
+    "sha256": "7f2c5b3d18034b499c36cdb2667a1c2c86eb32872b36b6302bb7546f80dce15f",
+    "bytes": 2106
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/ShipmentEndpoints.cs",
+    "sha256": "c50184881e6d0e0cd6deb73c938c5f316106236f4845846b1618eab4be6dc994",
+    "bytes": 2459
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/ShipmentExcelEndpoints.cs",
+    "sha256": "e5245bd5822cb3784d714970314e3c64a038c9b88fcbe18ed02b8a84918f2a16",
+    "bytes": 3689
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/ShipmentOperationEndpoints.cs",
+    "sha256": "5b0683dbfccc06ee8bcf6db861a0874f2d92f3fa9f995f0d91c81e3a430a6b73",
+    "bytes": 1835
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/ShippingFeeEndpoints.cs",
+    "sha256": "75d20b2c1ffbf9ee1d5df0c88d4da10a41e80b81ef86ed7e3f585de9c57d677d",
+    "bytes": 1540
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/SortingEndpoints.cs",
+    "sha256": "f72b420fbcff6375a7c6606f126531b3212a0fd0792cd193ff57462b7c34791a",
+    "bytes": 1418
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/TenantEndpoints.cs",
+    "sha256": "318ce00f200ae6f967bdc59071a5d3cd3ddd994456c9eab7adb78b53a9945d11",
+    "bytes": 3078
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/TrackingEndpoints.cs",
+    "sha256": "27a92de4568c16552e81cb05a6a106744ad5d885fc6574216700f276d62e8e3f",
+    "bytes": 2977
+  },
+  {
+    "path": "src/LogisticsERP.Api/Endpoints/UserAdministrationEndpoints.cs",
+    "sha256": "e0f9bc0ae174b71f3a5161fb0e51f7d61d7d40b8fdb70af58f7a7ae2fb975820",
+    "bytes": 2734
+  },
+  {
+    "path": "src/LogisticsERP.Api/LogisticsERP.Api.csproj",
+    "sha256": "fd66235cf2889288f21401efc6a9a21c0bf7e5d48a813ca0e761a7714440089a",
+    "bytes": 518
+  },
+  {
+    "path": "src/LogisticsERP.Api/Middleware/ApiResponseMiddleware.cs",
+    "sha256": "6048345f777d2ff2eae9737afc3aeb1f1a8bae7e22bbe89cba8c94485cffacdb",
+    "bytes": 2024
+  },
+  {
+    "path": "src/LogisticsERP.Api/Middleware/BranchAccessMiddleware.cs",
+    "sha256": "700c74d20b955be62e78c9524f47a63e3ab7707cb7b088729dc5354a2c53d850",
+    "bytes": 3088
+  },
+  {
+    "path": "src/LogisticsERP.Api/Middleware/CorrelationIdMiddleware.cs",
+    "sha256": "193034bd05705f41b1588f9b0a47debd66fcb90155460ed28a4d2fece80ae9d0",
+    "bytes": 757
+  },
+  {
+    "path": "src/LogisticsERP.Api/Middleware/PartyAccessMiddleware.cs",
+    "sha256": "f225cd4c5b9497d2b6108db9b6e9116d41e31f177174ec62aa2dc14002244695",
+    "bytes": 1187
+  },
+  {
+    "path": "src/LogisticsERP.Api/Program.cs",
+    "sha256": "1aed61a7f3340af328dfa22bec84814c1e07f469b196d0d8b5405fb80014229d",
+    "bytes": 9950
+  },
+  {
+    "path": "src/LogisticsERP.Api/Reporting/OperationsWorkbook.cs",
+    "sha256": "24c02740e482f73e39e7e732d08925d4caac456ae7f59a3fca14550a668ec764",
+    "bytes": 25506
+  },
+  {
+    "path": "src/LogisticsERP.Api/Security/AdminBootstrap.cs",
+    "sha256": "f43ca52a653ceda40c701d6684ae22447859b0ac0dc00465416e665a0e9d6d29",
+    "bytes": 948
+  },
+  {
+    "path": "src/LogisticsERP.Api/Security/PermissionRequirement.cs",
+    "sha256": "db0f9d75651fd33c37edf2f8ba3f5146840e5a678d41987362e18f55297ed32d",
+    "bytes": 945
+  },
+  {
+    "path": "src/LogisticsERP.Api/Security/PlatformTokens.cs",
+    "sha256": "1b17af74e85873984344494e187dd9e765c2f5092319081fdbcdf896d15eccd8",
+    "bytes": 946
+  },
+  {
+    "path": "src/LogisticsERP.Application/Abstractions/IDatabaseProbe.cs",
+    "sha256": "b436fd5d524a485c8727bf802cb31a6eea6d06d6e8bc15ad462647343f793ada",
+    "bytes": 459
+  },
+  {
+    "path": "src/LogisticsERP.Application/Assignments/AssignmentContracts.cs",
+    "sha256": "b510841b360497c8228612699f0dda6a6596715aded34175c59312a934447532",
+    "bytes": 1188
+  },
+  {
+    "path": "src/LogisticsERP.Application/Assignments/AssignmentService.cs",
+    "sha256": "48356ce34f4446adf355b5ab237a22ae95b36927bff03ffc82788c1154f8e735",
+    "bytes": 974
+  },
+  {
+    "path": "src/LogisticsERP.Application/BranchAccess/BranchAccessContracts.cs",
+    "sha256": "6b59a44520313158fed086ccd97e01b479243b433e935949c41130916102aade",
+    "bytes": 1084
+  },
+  {
+    "path": "src/LogisticsERP.Application/BranchAccess/BranchAccessService.cs",
+    "sha256": "c13c4a43f381746c41ae0177aed7efee2321934939addd282cd76ec5db9f6c2a",
+    "bytes": 843
+  },
+  {
+    "path": "src/LogisticsERP.Application/Collections/CashService.cs",
+    "sha256": "8e59b1d83b04a5ce1d9cc9401737f6ec2cd5fc2464036bbe0fa3bcbe22151187",
+    "bytes": 2154
+  },
+  {
+    "path": "src/LogisticsERP.Application/Collections/CollectionContracts.cs",
+    "sha256": "4cbd774e1897c4c090450816d804160d3214439471e4427ce5c053e2c0c9e733",
+    "bytes": 3111
+  },
+  {
+    "path": "src/LogisticsERP.Application/Common/ApiResponse.cs",
+    "sha256": "449b403a9fbb952672870d925d26983d17e7258358655ed30e0b718ca56894a3",
+    "bytes": 134
+  },
+  {
+    "path": "src/LogisticsERP.Application/Core/CoreReadContracts.cs",
+    "sha256": "424bd98fb890e2988276d5e250ea1fc05bff4eeebf82b5a942d76b10498bd3ad",
+    "bytes": 1785
+  },
+  {
+    "path": "src/LogisticsERP.Application/Core/CoreReadService.cs",
+    "sha256": "2d33e256ac4bd7d15988e379e2f9f27dff7714fc6db77b5c9508c4238fe74e9d",
+    "bytes": 2352
+  },
+  {
+    "path": "src/LogisticsERP.Application/Core/CoreWriteContracts.cs",
+    "sha256": "c7250b85f41c3f7a675d6f7bc5c38e0b2f3275f02a2ea5cd44e4315ba529cfe1",
+    "bytes": 1033
+  },
+  {
+    "path": "src/LogisticsERP.Application/Core/CoreWriteService.cs",
+    "sha256": "1ac624d3b59c107c46d56837b5a62b69d5182b8f625a5acf377efc7ebb232083",
+    "bytes": 1067
+  },
+  {
+    "path": "src/LogisticsERP.Application/Core/GeographyExportService.cs",
+    "sha256": "db9dda2130f3b88fe387e7b801786d72cddfa4fb92171fdd4ce79b07e2b084e2",
+    "bytes": 1857
+  },
+  {
+    "path": "src/LogisticsERP.Application/Database/RequiredDatabaseObjects.cs",
+    "sha256": "353c14fbd0a49fde06d4419469f2c89ed78b02dfef88a7bf358913fed886df85",
+    "bytes": 675
+  },
+  {
+    "path": "src/LogisticsERP.Application/Delivery/DeliveryContracts.cs",
+    "sha256": "2632d8cd334c34fc127fdf6fdbecb48aa1fb3bf94b696a1f2685fb36fa573aed",
+    "bytes": 973
+  },
+  {
+    "path": "src/LogisticsERP.Application/Delivery/DeliveryService.cs",
+    "sha256": "c35a937fb43ddc051f3d5491a582833fff367bbbdb14f2775e0d356372fd2467",
+    "bytes": 843
+  },
+  {
+    "path": "src/LogisticsERP.Application/DependencyInjection.cs",
+    "sha256": "ef2345c4d3ab42da5b23c39cf95ab1ca0a3caeee3781a3b1a7f7df3faa79ff0b",
+    "bytes": 3578
+  },
+  {
+    "path": "src/LogisticsERP.Application/Finance/FinanceContracts.cs",
+    "sha256": "f74061bebcf11d05ea15669caba21b0ce2354dce5672e1f801702a4b583384ed",
+    "bytes": 1472
+  },
+  {
+    "path": "src/LogisticsERP.Application/Finance/FinanceRules.cs",
+    "sha256": "600fd225bab1afc72e6a789a8fd5c66d4c351a931e5bf359f3c85d8c19a97d5a",
+    "bytes": 1053
+  },
+  {
+    "path": "src/LogisticsERP.Application/Finance/FinanceService.cs",
+    "sha256": "3740f291eb33f3630be7b9a33badc0146d80de3c2ed8e08a19d7d1e2354c580c",
+    "bytes": 1506
+  },
+  {
+    "path": "src/LogisticsERP.Application/GlobalUsings.cs",
+    "sha256": "c82b86e51801f1cc5f3974574ac081f5956e627d4d9605483ff7ddfcdc01decc",
+    "bytes": 52
+  },
+  {
+    "path": "src/LogisticsERP.Application/LogisticsERP.Application.csproj",
+    "sha256": "305a10b3f077dcf1dde4c62d72b7139597b71ab08bef5eef532f89955fd8d719",
+    "bytes": 292
+  },
+  {
+    "path": "src/LogisticsERP.Application/MasterData/MasterContracts.cs",
+    "sha256": "4675b81e089fd38cf60b86e9f8546302863ca92cb6fb6a84b65667be08bc60e4",
+    "bytes": 4660
+  },
+  {
+    "path": "src/LogisticsERP.Application/MasterData/MasterDataService.cs",
+    "sha256": "3b2f61044654e07ca427c06033bc0f079746d70a4b8a072685445247bbab4a28",
+    "bytes": 12995
+  },
+  {
+    "path": "src/LogisticsERP.Application/OperationsReporting/OperationsReportingContracts.cs",
+    "sha256": "7c554d72579454d986a5cbcd112346c919f606b1c6367f97563b7a09915b40ee",
+    "bytes": 808
+  },
+  {
+    "path": "src/LogisticsERP.Application/OperationsReporting/OperationsReportingService.cs",
+    "sha256": "5f436fb1b41ed677ff6998ee51d1d5512734b74bc46a8da77cc69d8ba1e6407e",
+    "bytes": 639
+  },
+  {
+    "path": "src/LogisticsERP.Application/Parties/PartyContracts.cs",
+    "sha256": "33a0a7444adea5541e73b45c97f46350b80ffeeaf72be98d5ab6d1c0dcfee853",
+    "bytes": 1964
+  },
+  {
+    "path": "src/LogisticsERP.Application/Parties/PartyRules.cs",
+    "sha256": "4eb07e3b5cdc6809efdc4aa2e519c9e3d320e553aaffb7e3d794d3ca3766b750",
+    "bytes": 974
+  },
+  {
+    "path": "src/LogisticsERP.Application/Parties/PartyService.cs",
+    "sha256": "ea2c1ae20716d7f855ffe36c492835e79bd1c5d2f9d38d98c3089ca10d52b0ea",
+    "bytes": 2072
+  },
+  {
+    "path": "src/LogisticsERP.Application/PartyAccess/PartyAccessContracts.cs",
+    "sha256": "2c7b5b1cd9bc98d9e5cbc83ff3547fe75aaacb8ad194a38f86c4c2edbc633921",
+    "bytes": 1443
+  },
+  {
+    "path": "src/LogisticsERP.Application/PartyAccess/PartyAccessService.cs",
+    "sha256": "5749172740b4a214abcf8d14ae184cabc1e3ea0526af664068aeea8374ee05b1",
+    "bytes": 1643
+  },
+  {
+    "path": "src/LogisticsERP.Application/PostDeliveryReturns/PostReturnContracts.cs",
+    "sha256": "c65cd95f809d3cea4d4a00a782633e098204922975c80435326934bf447a96b6",
+    "bytes": 1049
+  },
+  {
+    "path": "src/LogisticsERP.Application/PostDeliveryReturns/PostReturnService.cs",
+    "sha256": "e22618724665cb145400ef90d102361900e6ad761ea327b32dee477602de35ac",
+    "bytes": 1061
+  },
+  {
+    "path": "src/LogisticsERP.Application/Pricing/PriceContracts.cs",
+    "sha256": "a0f2a83b3a8e466ee2a6d2968755a114425674f7cccadd25bb5377c9fa633dbb",
+    "bytes": 2286
+  },
+  {
+    "path": "src/LogisticsERP.Application/Pricing/PricingImportService.cs",
+    "sha256": "b9f13909d0a0b996575b21c99deb43aa1e75dc1d46c995bffbf28d721dc8c119",
+    "bytes": 10067
+  },
+  {
+    "path": "src/LogisticsERP.Application/Pricing/PricingService.cs",
+    "sha256": "8bb91422d1ea77de355433d56330f70f2ed5293a6e9146583bb3af035de7983b",
+    "bytes": 1363
+  },
+  {
+    "path": "src/LogisticsERP.Application/Reporting/DetailedReports.cs",
+    "sha256": "ee1c7b5948d4a445c2bf992e39f83203694535230c700c60c9d4a41d32991343",
+    "bytes": 6056
+  },
+  {
+    "path": "src/LogisticsERP.Application/Reporting/ReportingContracts.cs",
+    "sha256": "85aa09e375859381f90bdae6160e559e8ef0c8573d8bff6127614a94722d35a0",
+    "bytes": 306
+  },
+  {
+    "path": "src/LogisticsERP.Application/Reporting/ReportingService.cs",
+    "sha256": "dd73968f8cb4a048e6c71ac94ac3d98c14c0e85c48c6516f2d57ae5f80204cdd",
+    "bytes": 621
+  },
+  {
+    "path": "src/LogisticsERP.Application/Returns/ReturnContracts.cs",
+    "sha256": "be9c38b15f97af25222e6f5c737480de63f8f3f7aa497d6e68d8ee6041de5749",
+    "bytes": 916
+  },
+  {
+    "path": "src/LogisticsERP.Application/Returns/ReturnService.cs",
+    "sha256": "5198349848f860f856ee1e6d5a32b9a836c122a7e5bfce2f3f40b1cbed81fa0d",
+    "bytes": 915
+  },
+  {
+    "path": "src/LogisticsERP.Application/Security/AuthContracts.cs",
+    "sha256": "fe3501e5455811d8afa0a14bfbc53b4c55b927e28a910ec8f50bf36fd34bc894",
+    "bytes": 1084
+  },
+  {
+    "path": "src/LogisticsERP.Application/Security/AuthService.cs",
+    "sha256": "822be19c88b0a6ed4add5c5cdf41aaa1e7acdfe5f4f148be53997292192b25d2",
+    "bytes": 3908
+  },
+  {
+    "path": "src/LogisticsERP.Application/Security/IAuthenticationRepository.cs",
+    "sha256": "910da8df82309cc5b0171873acd935626deca0fb4320c28464ad325257c64361",
+    "bytes": 1138
+  },
+  {
+    "path": "src/LogisticsERP.Application/Security/JwtService.cs",
+    "sha256": "e3c83052285dad453da65e9df1a826eb7a749935b782db58cf9a470b8362e3b6",
+    "bytes": 1506
+  },
+  {
+    "path": "src/LogisticsERP.Application/Security/PasswordService.cs",
+    "sha256": "a92165bb2e3eae8e6ebdc8e13312368fad35ece65c646eaf1acfa6f5b7f268b1",
+    "bytes": 1463
+  },
+  {
+    "path": "src/LogisticsERP.Application/Security/SecurityService.cs",
+    "sha256": "2159cc9476abb62a0b9a316944ec2b72ceab8d50b9ec28d426a619bcfa1e27f7",
+    "bytes": 3942
+  },
+  {
+    "path": "src/LogisticsERP.Application/Security/UserAdministration.cs",
+    "sha256": "16a9703353055b4e13904fe394fe69b09a8b9295871860250aca61e9ff585b22",
+    "bytes": 4595
+  },
+  {
+    "path": "src/LogisticsERP.Application/ShipmentOperations/ShipmentOperationContracts.cs",
+    "sha256": "fa6cbc480d49c829fa17b30af24a23a15c0044384825065949a496a10ec12350",
+    "bytes": 915
+  },
+  {
+    "path": "src/LogisticsERP.Application/ShipmentOperations/ShipmentOperationsService.cs",
+    "sha256": "ac6e43d0e441b202c21dfa7c420db17751572fed80cb9a9bfe8d588443a3f0d8",
+    "bytes": 1142
+  },
+  {
+    "path": "src/LogisticsERP.Application/Shipments/ActionExcelService.cs",
+    "sha256": "76a0a5a211d54d01f373c7943717be7cd5d24db7d5e818e00545511d5a22a125",
+    "bytes": 13875
+  },
+  {
+    "path": "src/LogisticsERP.Application/Shipments/ShipmentContracts.cs",
+    "sha256": "54ea48c810cc14cac6754c6731eee1dc58bbe97e62b1a7801943715cdfb70b6c",
+    "bytes": 2357
+  },
+  {
+    "path": "src/LogisticsERP.Application/Shipments/ShipmentExcelService.cs",
+    "sha256": "6d49f0c08afe54bd1def81a767aba8f1b88e409582defff48b0268293a3f2358",
+    "bytes": 9196
+  },
+  {
+    "path": "src/LogisticsERP.Application/Shipments/ShipmentRules.cs",
+    "sha256": "19e5158a56e33e24cb4b63445c16b35a72fc91d4135f418696f3810c2515069a",
+    "bytes": 795
+  },
+  {
+    "path": "src/LogisticsERP.Application/Shipments/ShipmentService.cs",
+    "sha256": "4eea9f4d714fe1d5b962756ad8fae6a1f13def59fb229571fe484f35b5556541",
+    "bytes": 2027
+  },
+  {
+    "path": "src/LogisticsERP.Application/ShippingFees/ShippingFeeContracts.cs",
+    "sha256": "106cded5f605982e1dca33a56a39f0441698a755ea31ba80b92b9c4eef5b0b10",
+    "bytes": 1072
+  },
+  {
+    "path": "src/LogisticsERP.Application/ShippingFees/ShippingFeeService.cs",
+    "sha256": "54b239f3076f2b37cb959c3c8e3eb96b2e41f0eab9ab01a288d8b6d07ea039da",
+    "bytes": 858
+  },
+  {
+    "path": "src/LogisticsERP.Application/Sorting/SortingContracts.cs",
+    "sha256": "f692a4146e06c29c1233fb1d067c9de5f24282cd528907b38549512598c301e1",
+    "bytes": 1272
+  },
+  {
+    "path": "src/LogisticsERP.Application/Sorting/SortingRules.cs",
+    "sha256": "fe173fb36fe51d3aab86fa191473e165f3f3773fff5bd36ad67c83c83b631e26",
+    "bytes": 384
+  },
+  {
+    "path": "src/LogisticsERP.Application/Sorting/SortingService.cs",
+    "sha256": "ba868682d3e76c947b3c7803675db2913c3fe290c4ac54faf50eebfaacba0585",
+    "bytes": 884
+  },
+  {
+    "path": "src/LogisticsERP.Application/Tenancy/PlatformService.cs",
+    "sha256": "4828a993ff2423a86da6d14fd1879c0276bdefdd68dc8579e2e12f92c62998aa",
+    "bytes": 1493
+  },
+  {
+    "path": "src/LogisticsERP.Application/Tenancy/TenantService.cs",
+    "sha256": "ae0d1546f82709c9b715a527c2e1890c8958cd46a174dce8cc34d0e1632442b7",
+    "bytes": 5782
+  },
+  {
+    "path": "src/LogisticsERP.Application/Tracking/TrackingService.cs",
+    "sha256": "f866f9c5c86eedfb1c3e94a8d19ba4a234ae311279465073b346b241caac83d2",
+    "bytes": 3357
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/AdminAuditLogConfiguration.cs",
+    "sha256": "26fc06fc070dd99e08458c0aeab02be988df7bf26d973fcd92b576d623c18c11",
+    "bytes": 1717
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/AdminIdempotencyRecordConfiguration.cs",
+    "sha256": "b060a96950adb32c91a929f68c8acf14a4eb45051a45df032c8bb5447a550d3e",
+    "bytes": 1886
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/AdminImportBatchConfiguration.cs",
+    "sha256": "615085c21e35659ad373d38420e411e0e8ecdc9ce505ef1dc0d252aa376b3924",
+    "bytes": 1942
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/AdminImportErrorConfiguration.cs",
+    "sha256": "0d3fbbf396d7bb81b185d4f90c26096c44a98191dca85dd20257675392ecb17b",
+    "bytes": 1161
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/AdminImportRowConfiguration.cs",
+    "sha256": "1fc4642def7f0cb96a47aa4fbd6dc388819b568caa6ba985a7c35fb9c9f55bf7",
+    "bytes": 1522
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/AdminSystemPolicyConfiguration.cs",
+    "sha256": "09f8d7ad07731ce3102bf079cf4765737394890cc6f5784dd46e52742073ccdc",
+    "bytes": 1806
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/AuditFinancialChangeLogConfiguration.cs",
+    "sha256": "516b1fe8c02c1963320cfe7d4a57dc558be06108c3ab5575f9932c6e1d84b4ce",
+    "bytes": 1652
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/CoreAreaConfiguration.cs",
+    "sha256": "c47b8cfc7e74a6c0e2d93493429b15635c6a940857d8ee8818545fdd307d2e06",
+    "bytes": 1083
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/CoreBranchConfiguration.cs",
+    "sha256": "99d2c920c2a313bd4d21e14ece4d03f807171b5d7e63d262194a69d00d2cf4d6",
+    "bytes": 1265
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/CoreCompanyConfiguration.cs",
+    "sha256": "83abf8b3f2f08641a2f11928542c024f713562a46bdc90ff190dec4f636510f4",
+    "bytes": 1377
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/CoreGovernorateConfiguration.cs",
+    "sha256": "d1e145c245a5de0974eeac6913f5adcad6fe91258e4c27c4c19243133c44996f",
+    "bytes": 1010
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/CoreNumberSequenceConfiguration.cs",
+    "sha256": "993fcd773d510666b3cb7343ff6fdae2f76939caad1ea57a347239f4300f5ed9",
+    "bytes": 1553
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/CoreWarehouseConfiguration.cs",
+    "sha256": "ea433a9a8a2f8f1445ce162a8d9c2b0c0a99e6420f9e079626b7d6bbe4ce8953",
+    "bytes": 1303
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/DbosysdiagramsConfiguration.cs",
+    "sha256": "68d135e96409ba7ee63a53ead4ef749187ab2a0ac2a8eaa325929ca9e3fa56b4",
+    "bytes": 988
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinAdjustmentConfiguration.cs",
+    "sha256": "f83ea6c81586bed528e3ffe901de0d5243910936700991b12f33dd65c98499b7",
+    "bytes": 2487
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinApiCustomerRefundCoverageConfiguration.cs",
+    "sha256": "f788555187d5b556f9ef1d7220769182b70eb250bae0db364f1b5d1e184e8094",
+    "bytes": 881
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinApiCustomerRefundRecoveryConfiguration.cs",
+    "sha256": "7ae800cd17b43811effd0451dce83450d8da2d77df8a85f6847f224b1da08a4d",
+    "bytes": 1293
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinApiCustomerRefundReservationConfiguration.cs",
+    "sha256": "10136be020bf2da3334cb0e1480a4092b0f0797dd5140ce3f2d23897964c3df9",
+    "bytes": 1010
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinApiFinanceRequestConfiguration.cs",
+    "sha256": "91ee831b48828493e58ff5a2fd394ad8b722eb036e1aa5f4d7486a9c62db237e",
+    "bytes": 1086
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinApiShippingChargeConfiguration.cs",
+    "sha256": "bc1d296952ab6129eebcc57f28c380ad8a1d6b53e55b99843739afeb77de2dbc",
+    "bytes": 1931
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinCashReconciliationConfiguration.cs",
+    "sha256": "d5a6282dcfcb9acb04bfdcd81f948710464c24c2b46a4da35781c2a4e44fad8b",
+    "bytes": 2456
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinCashReconciliationHistoryConfiguration.cs",
+    "sha256": "113be118b9375cce1356d3b0d9da9b4c34266261860855685b9d7aafe2cf44ce",
+    "bytes": 1519
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinCashReconciliationResolutionConfiguration.cs",
+    "sha256": "7112e1b0612756d35bde70d425695c0aa00e9305f30b5b5fa17a7b2f3d04197f",
+    "bytes": 1904
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinFinancialAccountConfiguration.cs",
+    "sha256": "852af24654df7e43cc92eb2dffd59ab1290923921629424127cc6ea7181c42ad",
+    "bytes": 1670
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinFinancialSnapshotConfiguration.cs",
+    "sha256": "d84ae7ce3552c4d930be831746d0095968d151aad753adab6089b583079b77c8",
+    "bytes": 2792
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinLedgerEntryConfiguration.cs",
+    "sha256": "d8bd26da306181843a79801ecec633ad207424a4424a532f1bb91de3f48f636f",
+    "bytes": 2302
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinPaymentAllocationConfiguration.cs",
+    "sha256": "20fec8d208fa94dd5d212935687edd813ffe6c9e4b06279b4945a920a3c8f9da",
+    "bytes": 1245
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinPaymentConfiguration.cs",
+    "sha256": "e34f8a31bcdba319a9d8a6310be4fe8174d06b45482a2f3c4cf5da50dee5ddd2",
+    "bytes": 2154
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinPaymentStatusHistoryConfiguration.cs",
+    "sha256": "b69e50c40be06b6c0fb2a7a44beafc900491cf2b8bf0e7e4b62afc27bb949304",
+    "bytes": 1360
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinSettlementApprovalHistoryConfiguration.cs",
+    "sha256": "7ff8d73ef789cf3b75cc31e75c03d18d18feb8a27a1df9b6fbb3f2037f40b16b",
+    "bytes": 1505
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinSettlementConfiguration.cs",
+    "sha256": "6f08283589c3312665637eb9f07c407b146e667ab2d2adba49385ef4a34dd1fc",
+    "bytes": 2179
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinSettlementEligibilityAllocationConfiguration.cs",
+    "sha256": "ff55cd211e28f97b9f3dcfe9d2c65017540e6ca34ecd13dcbfbdb318fc64cd5a",
+    "bytes": 1585
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinSettlementLineConfiguration.cs",
+    "sha256": "33b9422c675a67bc7b4e6a4d3a080e9037578f9774cd4b887e55dfb2e02b6db9",
+    "bytes": 1177
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinSettlementSourceReservationConfiguration.cs",
+    "sha256": "4a569cfe95716272e74a187760feadc8a59d63cc7d601eb0a6eae0ceb2921f7a",
+    "bytes": 1449
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/FinShippingFeeRecoveryConfiguration.cs",
+    "sha256": "dcf364ed2cd55f7c06b6df052260f3e202240cd350808305e918aec7f7dedf74",
+    "bytes": 1370
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsActivePickupShipmentConfiguration.cs",
+    "sha256": "a45ee464eceb0ce88aa7d36e82d0fac6f43b0cd85910c5dc0de3799aa7d9c3d1",
+    "bytes": 400
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsApiAssignmentPricingConfiguration.cs",
+    "sha256": "88b9333cea08720be7a26745d9a5d50fa5c8c238e0e97746f4593fd060302f74",
+    "bytes": 1276
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsApiCashRequestConfiguration.cs",
+    "sha256": "d41c70fd068e3daffbacd8eb30b9d56f3e2e0581d6b73fd7a83de76582ab7b5b",
+    "bytes": 1321
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsApiDeliveryScheduleConfiguration.cs",
+    "sha256": "3bcea35aa22e0d358b062575f2db260b8de9c0727af010fb9b835c0388519ee9",
+    "bytes": 989
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsApiPostReturnContextConfiguration.cs",
+    "sha256": "03b7360b7a61ceddda5d8302c483c2f14450ecaad91a1a70f836cf40be5edc0f",
+    "bytes": 747
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsApiPostReturnHistoryConfiguration.cs",
+    "sha256": "299dcd20df503b270732a68eb9f923be037deab7f7a92071c7e3f784b5f9ccd3",
+    "bytes": 1416
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsApiReturnContextConfiguration.cs",
+    "sha256": "18c5c88cb07e515958f8181953781c2b139d760c76215774966a2c8bd9063351",
+    "bytes": 841
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsAssignmentConfiguration.cs",
+    "sha256": "5b23c8c67c4e6e95a8ae6b638213d8a473dcfb46e433febd32422c5e84815736",
+    "bytes": 1664
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsCashHandoverConfiguration.cs",
+    "sha256": "0c51d12b32c4737b1dff34925a1c2a71f51992f7257aa762e9529def8bd78529",
+    "bytes": 2783
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsCashHandoverLineConfiguration.cs",
+    "sha256": "f2bb84fa6ab6c4430c5ca4dfd400385c3fe0427779a8ff546ae1fd5d91f06c36",
+    "bytes": 976
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsCashHandoverShippingFeeLineConfiguration.cs",
+    "sha256": "286e62e3524c6029136221b6bbb17bb9d28fd946a7e695e179af57c0558d5ea0",
+    "bytes": 1075
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsCollectionReversalControlConfiguration.cs",
+    "sha256": "518f3443360551faf55b8dd448b5b3c31dde135efa8466b160ed34c62cd594d2",
+    "bytes": 1031
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsCollectionTransactionConfiguration.cs",
+    "sha256": "33ce32b083d5ab8d70b6afe2e34072e9e517d42ceafb68a2016503f2bd7b1fb9",
+    "bytes": 2317
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsCourierLocationConfiguration.cs",
+    "sha256": "3092e8d25c2d51070d0e705ae367bb3b1f317d79be7a34712f3cef9453476234",
+    "bytes": 476
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsCustodyHistoryConfiguration.cs",
+    "sha256": "b430df50c1236d5b566abd244fc442ce5e24d0ce2b93004f9546968cab8d8359",
+    "bytes": 1598
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsCustomerRefundConfiguration.cs",
+    "sha256": "53c9dd3aa428c3581a2a28130e8cd78afc8162a8fe6b44af8ba99c0c63fe9617",
+    "bytes": 1972
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsDeliveryAttemptConfiguration.cs",
+    "sha256": "6247803a5715c32cd9d3f67a9e4518159a797036ee4ee2591633ee39f11e46d0",
+    "bytes": 1521
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsManifestConfiguration.cs",
+    "sha256": "7d91209e5cabe1ec225f81f48cff7d552a5a0fa2aa09e32819c6b0f045b72e28",
+    "bytes": 1631
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsManifestShipmentConfiguration.cs",
+    "sha256": "9cdd76e189993148dcb1dfdd6fccc551a30fa5ac56eb5b982d7cd1a7b26f4db8",
+    "bytes": 826
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsPostDeliveryReturnConfiguration.cs",
+    "sha256": "d444e6aa8165d35ad562b28eb088f3fb6ce25896636114c3b792912c2fdbf196",
+    "bytes": 1821
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsPostDeliveryReturnHistoryConfiguration.cs",
+    "sha256": "06b92681cdc2c0dfc952c24d613cd20cba23f0cb3c40733969a0613e516c8221",
+    "bytes": 1519
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsReturnPickupAssignmentConfiguration.cs",
+    "sha256": "d569e6fb80aa521e8e4e06c48e3d8ddd110d06d0c4163672113bc56ba882f14f",
+    "bytes": 1487
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsReturnRequestConfiguration.cs",
+    "sha256": "2c1e11be4a75e01ab0bf1c9aa7d7ccb0890f8b138fb451905773e190430edcb1",
+    "bytes": 1563
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsSharedCourierLocationConfiguration.cs",
+    "sha256": "60c78ed9012ef4d937a1b4fb614af36fa813be55cdbf869b9c706b6e8dd9adc9",
+    "bytes": 404
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsShipmentConfiguration.cs",
+    "sha256": "0c7c98b45326230e4561575aae3354362ad3bbbb91565418b6056a69b32d4a55",
+    "bytes": 3190
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsShipmentPriceOverrideConfiguration.cs",
+    "sha256": "c355e20fb4435ab39e530c71ac2e56f52ce76565914b8e240e391458782a38ee",
+    "bytes": 2004
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsShipmentPrintFeeConfiguration.cs",
+    "sha256": "334ba11963f7cc7c32ab05adbfb0f6323060c1c65eab5a622d5569a52834f4b3",
+    "bytes": 432
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsShipmentStatusHistoryConfiguration.cs",
+    "sha256": "5c99582e76523ae7f2a26c9d37b3d50bf87777c01a6aad5d6d80cac6df99f5db",
+    "bytes": 1470
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsShippingFeeCollectionConfiguration.cs",
+    "sha256": "d6ed10056ad534266715a1aa36c299a00c674b6e4d9cc73a1ef0491d4fcbbc22",
+    "bytes": 1950
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsSortingBatchConfiguration.cs",
+    "sha256": "9870b4d50459f068bf279dfd1e8e4d7fb8a162d972b2a694d61b91a91e48c5b9",
+    "bytes": 1305
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/OpsSortingBatchShipmentConfiguration.cs",
+    "sha256": "17afacb2af87957a53ef77a739309327bda28ddeaf7d141c580d6ea3410cf1ed",
+    "bytes": 869
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/PartyAgentBranchConfiguration.cs",
+    "sha256": "c91352d47c4e0b6340e9a3c5c345848f17ca0a5d507c6b637765511972f772f3",
+    "bytes": 927
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/PartyAgentConfiguration.cs",
+    "sha256": "4fb46c2be107065d84494489494bd258d19be5c52d6d54efaf378ca37f579f69",
+    "bytes": 1739
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/PartyAgentCoverageConfiguration.cs",
+    "sha256": "1b0386c335822ec3be93fa2071c8890f50e93e19de115fc182d464d8d326c331",
+    "bytes": 1043
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/PartyCourierConfiguration.cs",
+    "sha256": "3a2e3c0ae1f677b13434983395d79521668add29d4b6f7307b2f2669cf41e234",
+    "bytes": 1639
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/PartyCourierCoverageConfiguration.cs",
+    "sha256": "72799a14ba02d2d5b866bcd71d47118416ae25616d86e6f148129fdd2fbffd21",
+    "bytes": 1061
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/PartyMerchantBranchConfiguration.cs",
+    "sha256": "fb951095feb073fdb2802b50503fd5560e3d1500f8f5d864bb5f3196351cb151",
+    "bytes": 1074
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/PartyMerchantConfiguration.cs",
+    "sha256": "40c591c7164784b412332038e883566d1c8a4eca214aa06c99971633cdef544c",
+    "bytes": 1631
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/PriceAgentPriceConfiguration.cs",
+    "sha256": "529fff1d1d23e2264d4250caa7dd7a913a18969d9f263fe132a27f2d9022ee62",
+    "bytes": 1613
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/PriceCourierPriceConfiguration.cs",
+    "sha256": "c3eda93d0c04f7df44414a2d62795be235803222a0ee6550b006dee5e85a9fe8",
+    "bytes": 1635
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/PriceMerchantPriceConfiguration.cs",
+    "sha256": "fddee6326949d55d7cdd18ab918af805696e8592a85c29a8295a248c5d2503a5",
+    "bytes": 1646
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/RefAdjustmentStatusConfiguration.cs",
+    "sha256": "be5aa104d7bba5140c5fa482653d9845dfefd7b2d7463fc21f9f7941a7805b12",
+    "bytes": 816
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/RefAssignmentStatusConfiguration.cs",
+    "sha256": "2a8e72bbdd0dccae5056647e79dfb67ec7803efb7f8cc7a8084b03d8995ecb14",
+    "bytes": 816
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/RefCashHandoverStatusConfiguration.cs",
+    "sha256": "19f82dd7fd3b6ba1653f702971a2fbde5b7fa5f2b74274ea97cb2d229737bd92",
+    "bytes": 824
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/RefCollectionStatusConfiguration.cs",
+    "sha256": "5fbb5b6feb0ff3e9381d9a7c3a6a335083270c42b74f9daee5f44c7da91b83fb",
+    "bytes": 816
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/RefFinancialAccountStatusConfiguration.cs",
+    "sha256": "83911601f10a1cd165572b6b7552ee3053958d58c78443f75484565dc72ff45c",
+    "bytes": 840
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/RefLedgerEntryTypeConfiguration.cs",
+    "sha256": "4e2c4faad9689d411449852f5f5b9096ba07c2897609680c05166812aae67795",
+    "bytes": 827
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/RefLookupValueConfiguration.cs",
+    "sha256": "d5aaed19bfa3318b98583965b2e46be33bfc37fcf95fa00ecdee8a92c6caca80",
+    "bytes": 1414
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/RefReturnStatusConfiguration.cs",
+    "sha256": "eba7fb5f2bb1a8af27e6da23d90b0263811b81cab842e3c57579715f4a5fbdd6",
+    "bytes": 800
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/RefSettlementStatusConfiguration.cs",
+    "sha256": "1f99c976fa3d8349ec94f5a1283e89ca8fefd3b3a9cfe65578c185e53bc1581d",
+    "bytes": 816
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/RefShipmentLocationTypeConfiguration.cs",
+    "sha256": "fba0ddd9b413c4c5fea900c82c0707efbbab74b9871cd36c1036ebb90bfc2ac5",
+    "bytes": 862
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/RefShipmentStatusConfiguration.cs",
+    "sha256": "f3c8b5fc6851cf3fc5cb83c4d6fc4bb64cf93079373dffb7f102537dbab2eb83",
+    "bytes": 1044
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/SaasConfigurations.cs",
+    "sha256": "ae3784456cd224576ef9105c3d5a20a75ca470196cce6dcce85958a2412bf099",
+    "bytes": 1510
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/SecApiUserBranchAccessConfiguration.cs",
+    "sha256": "c9eb09f28b6eb7953503475da01cea2616685ce2399b3f70d599ca83f113da44",
+    "bytes": 1553
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/SecApiUserPartyAccessConfiguration.cs",
+    "sha256": "128700bc49ffe4d2d26411de45dc58998c03d4fa00c3b4fb955ecd28a4d300b3",
+    "bytes": 1819
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/SecAppUserConfiguration.cs",
+    "sha256": "3df9b403fb47e70f79234102b7cae12fbc2874c5c9676cd75d6a7337f32f97dd",
+    "bytes": 1489
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/SecAuthCredentialConfiguration.cs",
+    "sha256": "1e3a27f8123ebab8237424c951e494a2e648ecd4293b3c3657f29b708c8f9886",
+    "bytes": 1332
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/SecAuthRefreshTokenConfiguration.cs",
+    "sha256": "8311702711b936b7140e52dd6ac5a2a74ff24ecf1e0018fc8362afb353aded4d",
+    "bytes": 1412
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/SecAuthSecurityEventConfiguration.cs",
+    "sha256": "606749bc2216222704dbca58447fae843a321674c6e420a455b621fd89607e2c",
+    "bytes": 1256
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/SecExternalUserLinkConfiguration.cs",
+    "sha256": "e5c64c2f8b3152ba8ff0d425be19b115842cb04519c5d061f2f77166279c6026",
+    "bytes": 1252
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/SecPermissionConfiguration.cs",
+    "sha256": "ad2b49662e06f99389eef5be092dda7a11d97105ebaf8c9f4947af6cd6db1e37",
+    "bytes": 915
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/SecRoleConfiguration.cs",
+    "sha256": "39f443bd51751c3fc4d8ec8bf5d7b4a4c3f4be368265a9f1c94b7a785334ed37",
+    "bytes": 976
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/SecRolePermissionConfiguration.cs",
+    "sha256": "4f26a5a4618757446cd5a915f2415f0122d57656e05f340b1921b19751f04dcb",
+    "bytes": 807
+  },
+  {
+    "path": "src/LogisticsERP.Data/Configurations/SecUserRoleConfiguration.cs",
+    "sha256": "7112390338a668b57725e2ed02a46247109bb5cd4e591a95c132dbc0ba75165d",
+    "bytes": 791
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/BranchSqlContext.cs",
+    "sha256": "58f255581d7f86fb03efb57cf9f88fad0a34794dda4faa90ba63ccf15c4f1791",
+    "bytes": 854
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlAssignmentRepository.cs",
+    "sha256": "ffb02b35ced67efc3dcce8a8d86d15f124e8d05c8903454bd038ae6444564a9f",
+    "bytes": 4657
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlBranchAccessRepository.cs",
+    "sha256": "f6d93b6980c02cf8c3c0dc43c47a4aae0dec2e0f2d594a02ed4652223b48e1c7",
+    "bytes": 3218
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlCashRepository.cs",
+    "sha256": "1c463621fa6a3f41dd0b41a37c48a7e0bc12055b8e18f746d7d9e0c97e1e0459",
+    "bytes": 10733
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlCoreWriteRepository.cs",
+    "sha256": "5e3fe0a37a6c082298f3d9cf6e016dd2f452bbb0428eaa154a1ff16598550492",
+    "bytes": 9935
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlDeliveryRepository.cs",
+    "sha256": "fb682161d99de6e3eac1e2c143ae5ae7447cf41e59dc75eb2e486d64a39db57e",
+    "bytes": 4247
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlFinanceRepository.cs",
+    "sha256": "546b8add4623a679d65f064d894601d6183adbc9586993be1782fa737eebb81e",
+    "bytes": 5239
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlOperationsReportingRepository.cs",
+    "sha256": "cf24a4c12a6c960eb3508ef84bc4ee4af48f157a08c3deda06681c2d5b3db5bd",
+    "bytes": 4767
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlPartyAccessRepository.cs",
+    "sha256": "a003f0fe8e0e575db1ce3c4678520000a6e6f7685483f07ef3cbbbb5792d2f8e",
+    "bytes": 6491
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlPartyRepository.cs",
+    "sha256": "07290ec24fb2d1dd7e353cb11f6fc181e85e1d7d7f1df5b4d637c5f2db171c7c",
+    "bytes": 16591
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlPostReturnRepository.cs",
+    "sha256": "f89a200aea7df9d75bd7aa3b740e2bce096ce55615827e57ce167886ebcf5fbd",
+    "bytes": 4141
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlPricingRepository.cs",
+    "sha256": "83d3812c07c1fb3528f243f9c7867c4d4162286bacd44ab4e1221f5aac2c5e44",
+    "bytes": 10735
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlReportingRepository.cs",
+    "sha256": "07c4529fea22072707d9b27cf5f835a7e33af6478ae73c1e5ee3d109af6d4cd8",
+    "bytes": 2024
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlReturnRepository.cs",
+    "sha256": "d48942226fbbfb76fd7c5df2cbb4c2e17b0008dd2d50f80a608271ff30525ffe",
+    "bytes": 3773
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlServerDatabaseProbe.cs",
+    "sha256": "c720cc324577af02a728c7d40f79a0ea13b8514dd2ae3e04d2ad60037bb49801",
+    "bytes": 2306
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlShipmentOperationsRepository.cs",
+    "sha256": "f45d77ad8cebba6e0eb849eda1dbd04c21e95f1ad16d3672fe4b14141c6bb3bc",
+    "bytes": 3287
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlShipmentRepository.cs",
+    "sha256": "b9dd9de2559c80f613688d947a63882394379eb606a26ff664e452addd964697",
+    "bytes": 8786
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlShippingFeeRepository.cs",
+    "sha256": "29de82407efabca0e24691815fa47d6a2e76a83b4fd87e8088e216dc33193327",
+    "bytes": 3491
+  },
+  {
+    "path": "src/LogisticsERP.Data/Database/SqlSortingRepository.cs",
+    "sha256": "eb43c325f9c591ac8d2fe56325fe6f449d8a293fdecfc236dcfc796eb6892ae8",
+    "bytes": 5314
+  },
+  {
+    "path": "src/LogisticsERP.Data/DependencyInjection.cs",
+    "sha256": "59dfaf68ffcffc08d9040031aedf848b597151e86dfad1fea6264eac4cdd3863",
+    "bytes": 6820
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/AdminAuditLog.cs",
+    "sha256": "4755cfa15fdde93063e0ff86a5fa74c90150c106efed2b2122860ab145e485f4",
+    "bytes": 518
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/AdminIdempotencyRecord.cs",
+    "sha256": "8f88352aaaa1c33bd2fa20a2ec453ac6aeee18ed64b00e2f96543eaf3a1a2617",
+    "bytes": 585
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/AdminImportBatch.cs",
+    "sha256": "59688bc1ea00055fa3de01f0a18013eece368c32fc45e3aea10ba9e3eb3473e9",
+    "bytes": 577
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/AdminImportError.cs",
+    "sha256": "c9cdcf8464ce00aff3696f70587a6345740472e2c9f1a6728ef26aa17fb7e9a1",
+    "bytes": 326
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/AdminImportRow.cs",
+    "sha256": "3302ca28073e9156ce120e9c04677ea578eeca46da03496f4fc71cca6f0ad06c",
+    "bytes": 462
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/AdminSystemPolicy.cs",
+    "sha256": "96a20a4cf47df21efc3cf2548fb1241b51a2d99b3a28edf183cd64b0262f4433",
+    "bytes": 539
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/AuditFinancialChangeLog.cs",
+    "sha256": "43e28b72770b26331477ab7f3f278e2e3ad8e7232423058ad90125807f2b4f92",
+    "bytes": 480
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/CoreArea.cs",
+    "sha256": "c269f9ac0837447db59d02f7cff8eef1e2a834ba9c272bf9ca731b8c9635825b",
+    "bytes": 298
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/CoreBranch.cs",
+    "sha256": "d6a4f493dd8059d715655f6ae29cfe14329bbb5c6fd6c508984e9c95fcc9f517",
+    "bytes": 344
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/CoreCompany.cs",
+    "sha256": "1dfcf575d85a2f314fbdfcdeca78e75d804a233adacee9469cb07567c74849dd",
+    "bytes": 422
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/CoreGovernorate.cs",
+    "sha256": "34d70330a98a31c4c4684bc9141f481e9c65ada83c5551d6ff969defbf65a3a6",
+    "bytes": 274
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/CoreNumberSequence.cs",
+    "sha256": "01a72b36a73010581cea1e6508f2750d3a366056fde54fdc635fc8b549b08a3e",
+    "bytes": 468
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/CoreWarehouse.cs",
+    "sha256": "508f5bae8078fe10d1d6dc49602807610d035e4cc75fa62100ff98d9426b912a",
+    "bytes": 351
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/Dbosysdiagrams.cs",
+    "sha256": "4a929c79c833686fba13a48d16535075cbce500e877d87e9c39840eaba7f1ea0",
+    "bytes": 267
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinAdjustment.cs",
+    "sha256": "3cde9e86f4de1257af82e2638bb4755362a316d686b0c12162ebb34b92912d28",
+    "bytes": 794
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinApiCustomerRefundCoverage.cs",
+    "sha256": "9b29ef4bd0fbc0c93308e15ad1a463d251e6f4a8d050c8b5d84d97c29502a489",
+    "bytes": 211
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinApiCustomerRefundRecovery.cs",
+    "sha256": "3051bc5081d0e8d950319ca0950736edfbb07d10cc74b7b762353277f38f9df8",
+    "bytes": 346
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinApiCustomerRefundReservation.cs",
+    "sha256": "e06fe25d5e62b0246a5bac11ec134e70f8f52a8bcd316e23f236b9758a671ea3",
+    "bytes": 257
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinApiFinanceRequest.cs",
+    "sha256": "f13fda7e9b6367d3ee53de8efd42e4eb1f8a28f202c8a4a4daba75a4975b9f27",
+    "bytes": 286
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinApiShippingCharge.cs",
+    "sha256": "893bb3b78e3bf827b2191299c9fcd3f774b60743e58b3e16c4cd3559683e1315",
+    "bytes": 563
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinCashReconciliation.cs",
+    "sha256": "0e467ae0496a34bb81da15c9a76b7a059f0fa32e3cd713da69ee5495fa91f50a",
+    "bytes": 750
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinCashReconciliationHistory.cs",
+    "sha256": "e74a403541c9d17be9ede95db9c5d8ac2e9533a1f8f23b6cb71b72f42dd2e7cb",
+    "bytes": 437
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinCashReconciliationResolution.cs",
+    "sha256": "23c5eeeee393247031f6f4d5534882f40aa220806e8ffea3d90009a81fa87532",
+    "bytes": 574
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinFinancialAccount.cs",
+    "sha256": "fbd2efa004fe46e16fa1c30cacc761003c19d03be000a836c2ef08a5d1a73acc",
+    "bytes": 500
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinFinancialSnapshot.cs",
+    "sha256": "70c8ee565ae07203d1a5d321594fb1a2d25d313704cfbc5f044449e32c2f64f2",
+    "bytes": 853
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinLedgerEntry.cs",
+    "sha256": "63d0eaf6a739b9dfc1698e59486fc643a821106c382dfd620d54aca76e4a1e87",
+    "bytes": 707
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinPayment.cs",
+    "sha256": "0b495d360647e22f4ade004da7b7acdf07e58a9e31cf0e0e694bafd5c5f251ca",
+    "bytes": 674
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinPaymentAllocation.cs",
+    "sha256": "882d23ae84e28654f7459735d859542e89216a8c2dc9502c39ac4242c68fea23",
+    "bytes": 338
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinPaymentStatusHistory.cs",
+    "sha256": "e286202247e1436732777580a8cac606441c61d529ce1bd584f15d7e0dc9e2ee",
+    "bytes": 381
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinSettlement.cs",
+    "sha256": "fafa534dc5d558d0a1980caa5e8d23275a789d367f028d496552a6dcdf050a42",
+    "bytes": 671
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinSettlementApprovalHistory.cs",
+    "sha256": "4cde837edac9ac095bce57898bbd75e29e0fc39dbb258e386956b0d7d1c017fa",
+    "bytes": 430
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinSettlementEligibilityAllocation.cs",
+    "sha256": "ac0e3581894fba7b5cbfc0f8bd1a4c9af2494ca0633d4fb2e29abc038ab3844c",
+    "bytes": 452
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinSettlementLine.cs",
+    "sha256": "5734f53d0ced3a7495872d504e37137e5321694e1281d068c3c59c705ddaa77b",
+    "bytes": 325
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinSettlementSourceReservation.cs",
+    "sha256": "f2db97e099cd858590a66b2af5ae34d25f04e6f76b0a5aa32d068b9bd7188b2e",
+    "bytes": 417
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/FinShippingFeeRecovery.cs",
+    "sha256": "c0c062394bfce12205d587c4b9704e8ff0a8a0cef59bdfc45b94bed5eabb32ca",
+    "bytes": 381
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsActivePickupShipment.cs",
+    "sha256": "edfaa3d3a9bb7f36980cd47fed99e580ad2f918e63d0285296aa27a918caee3a",
+    "bytes": 259
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsApiAssignmentPricing.cs",
+    "sha256": "234a41f5004a9f83ae3d6b75f492aacd8ab0a78459d38fd1721c480c797d14ba",
+    "bytes": 361
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsApiCashRequest.cs",
+    "sha256": "3c4aafe749f853f2adc6bec1e0db7d2490f899b59f354350396257876cc55996",
+    "bytes": 372
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsApiDeliverySchedule.cs",
+    "sha256": "379f6bd06520d621fcae3e5c4abc02e98e7729c27ea2c5be50dc7ceffb84738a",
+    "bytes": 250
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsApiPostReturnContext.cs",
+    "sha256": "e6e058fd016979a98cdb4d53d199a836ac75561ee4e6d969a163199fc63ffedb",
+    "bytes": 181
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsApiPostReturnHistory.cs",
+    "sha256": "c30778fb3666b970bbd906dcc5c86b06ef935050462909f95688490603ed1e36",
+    "bytes": 403
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsApiReturnContext.cs",
+    "sha256": "54f6635dad18355b698980ab0d8d031ab83609a39e5f47ecdccefa2bb1795e81",
+    "bytes": 219
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsAssignment.cs",
+    "sha256": "6dd89e04ab50b9244360acd74760d85496a205742b6da0fa35c6f19de9ea0b8c",
+    "bytes": 503
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsCashHandover.cs",
+    "sha256": "2f7181537a7e9a9f25686e7ac5a35d20b19d3fb8a9c288192995903d808ba6ee",
+    "bytes": 886
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsCashHandoverLine.cs",
+    "sha256": "bc3b3cf7e94a291af84a3ecd4297b608494446fbd33a400bcdf280a070ce0246",
+    "bytes": 253
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsCashHandoverShippingFeeLine.cs",
+    "sha256": "52d07aa90c865d1f96efbad682f581539253e5aaddeb287e4eb692e8ae352e27",
+    "bytes": 286
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsCollectionReversalControl.cs",
+    "sha256": "080e16300f010cd59e85f74b8aa7c17319b99e481f0427b3f2f944df02f90467",
+    "bytes": 281
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsCollectionTransaction.cs",
+    "sha256": "2c925ed42a3389c2028942987c5a46cf64bf4fc01f687342b8ab50a4cbc0ac75",
+    "bytes": 723
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsCourierLocation.cs",
+    "sha256": "884e4e1eef0883eb13325db2ec8e467d1a6adbf0f96e20d049e538704fe7af23",
+    "bytes": 405
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsCustodyHistory.cs",
+    "sha256": "73001b92d5cbbbc695f47751cd3f4bee05ab334fcd5065e40a3f903f8836cee8",
+    "bytes": 472
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsCustomerRefund.cs",
+    "sha256": "dd210c499a7d85f129ef078c65dfffca3e7d75a72556fe571df5551bdf57f9c3",
+    "bytes": 577
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsDeliveryAttempt.cs",
+    "sha256": "93ca4525f89c27477016175f51f4a9c2779d762df455e61cd903d6dfcb757dc0",
+    "bytes": 445
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsManifest.cs",
+    "sha256": "7aabffa5d9de3a50fed1a0a7b672252fcd2ae24811ee94d78b2fb7c2c9adcdf5",
+    "bytes": 477
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsManifestShipment.cs",
+    "sha256": "bbb71f826669af6bebf0d5e8a8e0822a3a805663a8721a40e04385eea4f8f7ee",
+    "bytes": 197
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsPostDeliveryReturn.cs",
+    "sha256": "c513257cea4a70b7b323beddebb8786d2bdf7d980e2ad4202d2bc0444abff2fe",
+    "bytes": 559
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsPostDeliveryReturnHistory.cs",
+    "sha256": "0dc86322bcb6bc53b9c5df2146b19b9ecca7fadb2ab9aac738c288c3de6d31b7",
+    "bytes": 437
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsReturnPickupAssignment.cs",
+    "sha256": "11fdbbd0ef13960416f52b409ff399e0f9ef155b845db9ae72bcc0a9104034f6",
+    "bytes": 429
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsReturnRequest.cs",
+    "sha256": "8adcdcd7a97616d7fc2164608d752f7d2e3558aacb291997f37735b046d0281f",
+    "bytes": 463
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsSharedCourierLocation.cs",
+    "sha256": "b66c06fc9e35989ec1b0c46295e040184e7aa71c0eb342777bd699ebd7708cb8",
+    "bytes": 455
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsShipment.cs",
+    "sha256": "d18c566d17f9df36c6853ba034f1c70d76e4965481e4e8807bc160b8f3c5c44f",
+    "bytes": 1036
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsShipmentPriceOverride.cs",
+    "sha256": "32c390e441807648eab6474035819957291fad3fcc69caab855fcb103488ccc6",
+    "bytes": 608
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsShipmentPrintFee.cs",
+    "sha256": "a86df6c58547aad22c585564ce3cb37ccb65a1eb91960e1a64f7438a46c0e2b6",
+    "bytes": 194
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsShipmentStatusHistory.cs",
+    "sha256": "de0db417e94dd8dde38e2071871be31fce68047e9d87b81ed22d747085d9399b",
+    "bytes": 418
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsShippingFeeCollection.cs",
+    "sha256": "ea04d8932835f44df74bee8d77be44ecca7fb3d016bc55ffe9a436cd8d75b3a7",
+    "bytes": 560
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsSortingBatch.cs",
+    "sha256": "7d02bfaa0c095cb54d851ba28cfe1093a3cc4d3ee886bca940ca65b2d79f104c",
+    "bytes": 353
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/OpsSortingBatchShipment.cs",
+    "sha256": "c47f6d56eadfecfff7a206fa28a6fef6ae89e0af2feac56d2ef5271cc81c826f",
+    "bytes": 204
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/PartyAgent.cs",
+    "sha256": "f3847fe4f219df946a62864cfee2768fd6fbd241c53a3833eee6551ee9bc55af",
+    "bytes": 509
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/PartyAgentBranch.cs",
+    "sha256": "8ad5553f905d4cf8283dd547e130fe5d250692ecb8c5b630e9e453b07669f067",
+    "bytes": 224
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/PartyAgentCoverage.cs",
+    "sha256": "0ca7b23f45e2817985a5b5b958f19fa28a85bf711c3fdbaae83a2c4f99790117",
+    "bytes": 264
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/PartyCourier.cs",
+    "sha256": "37aa1431ab83c974efc6325215a8978526187459d34bd1c56edc8162e5970e13",
+    "bytes": 467
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/PartyCourierCoverage.cs",
+    "sha256": "5baa09a265b478875408f7e032986d8523797f85c8aa3c290cdceee09b87c895",
+    "bytes": 270
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/PartyMerchant.cs",
+    "sha256": "4ad90e2f4b957f3e8ca3d28dda3aae5538229a850c7aae79e95edd2fe8d5d797",
+    "bytes": 467
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/PartyMerchantBranch.cs",
+    "sha256": "302101ed3f0b580b139c1928972821abc05a860448ff6a0a92f61ba69423a494",
+    "bytes": 268
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/PriceAgentPrice.cs",
+    "sha256": "62e66effe86f7c5cbfcf4b907bc5b6cd290bd4217908f242912f30965dd8031f",
+    "bytes": 460
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/PriceCourierPrice.cs",
+    "sha256": "88958c0b34db3e640aa080222740acaa27eb79a4fbbaae8adf06bc0890ca8460",
+    "bytes": 468
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/PriceMerchantPrice.cs",
+    "sha256": "edce025ec907fec64347d599f14bdf9de43f93517930e1fa785665122da91a7e",
+    "bytes": 472
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/RefAdjustmentStatus.cs",
+    "sha256": "49a24256d7d595bc4d3d77010095434510e43f211d1abf3bf3249277379cfcb2",
+    "bytes": 215
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/RefAssignmentStatus.cs",
+    "sha256": "57d5a8b2e3bcb0f6f95515ec73a3542a99cfb7c4857ac47c30ba62709bdb3034",
+    "bytes": 215
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/RefCashHandoverStatus.cs",
+    "sha256": "3fb8df16ad13341646691c1f46c84259720960548629c2bae20ee08bbbd29780",
+    "bytes": 217
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/RefCollectionStatus.cs",
+    "sha256": "0d0d2cf262a875afb4976885b0c2b69b36ca215e4c574ae16b5de8c57458cedb",
+    "bytes": 215
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/RefFinancialAccountStatus.cs",
+    "sha256": "e6dc58552ca121eb2740ace12c2970490c1416303b0f3f4776cbf9c742b9c748",
+    "bytes": 221
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/RefLedgerEntryType.cs",
+    "sha256": "996bcdbbade0d724e1d25dea2e0c7d1b41d23ff08d1895a8dc23e20e04a233b7",
+    "bytes": 220
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/RefLookupValue.cs",
+    "sha256": "c8e20821abfb0acb484768a3eb8a45bfc62c29813c0cd3f428b7efbc6025d964",
+    "bytes": 403
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/RefReturnStatus.cs",
+    "sha256": "be82ba1eb5bd96a347fb755a7c59179c63384640dc5f6d6058e86cc867e8063b",
+    "bytes": 211
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/RefSettlementStatus.cs",
+    "sha256": "af1ae61f79c53a601136de34c4df9ca61da3eb9c4d1b941ddfbc9b260fae5c60",
+    "bytes": 215
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/RefShipmentLocationType.cs",
+    "sha256": "ded7cd2050d0f12b0c84ea3201d93bc2d96713a0edeeee9880963a3cc2601e4b",
+    "bytes": 231
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/RefShipmentStatus.cs",
+    "sha256": "edd30180df4eaa34771e70135286b54b9876fd58b3f3084c334c7427868d95ff",
+    "bytes": 283
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/SaasEntities.cs",
+    "sha256": "7f7a9a59d46a310add6e1f878e886812f8cef49b93f3e406e50d8bc494533dbc",
+    "bytes": 892
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/SecApiUserBranchAccess.cs",
+    "sha256": "f09861c94e9e33abc34557b0553f78e6bee2565917f5baae971499420e107536",
+    "bytes": 422
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/SecApiUserPartyAccess.cs",
+    "sha256": "9153f445343d6b717320c5a0e8bbfafc5b4fb8f32e8ad9b340ee404ecc27a7c6",
+    "bytes": 542
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/SecAppUser.cs",
+    "sha256": "838806c683b8612cf3464ba214a72407425a8a98e68cd7afb3e472777bdc1a2d",
+    "bytes": 427
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/SecAuthCredential.cs",
+    "sha256": "6f06e3516b4f609792df1db8d16258cd5d359bfba1bbefef7be1582f51da9add",
+    "bytes": 377
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/SecAuthRefreshToken.cs",
+    "sha256": "0ee1cf8b176babb96ffbc51366fbed34a892085a1b14f26c3d99093677d92da2",
+    "bytes": 394
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/SecAuthSecurityEvent.cs",
+    "sha256": "4a6276238023f8f18feacfbb35c8bd459799409189583f2ad2f726f4a19a8f85",
+    "bytes": 354
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/SecExternalUserLink.cs",
+    "sha256": "102b89d1b72bdbb1fae52ffc8b72aaa4d97e747a88e528f99c22a6005a6de903",
+    "bytes": 350
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/SecPermission.cs",
+    "sha256": "972fd10a6a402e63a533252c680c150e18b3e1665b677e9ca4794f3aa4affa70",
+    "bytes": 244
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/SecRole.cs",
+    "sha256": "cdc9de84f7548e7b7640fc57ff5bb13c5f053d4bc62580a038cf06d020957c89",
+    "bytes": 262
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/SecRolePermission.cs",
+    "sha256": "5c585acbfe97a6427372aabec2cadba36fe7dd18b7f4f3656bdbd9745b7fec19",
+    "bytes": 189
+  },
+  {
+    "path": "src/LogisticsERP.Data/Entities/SecUserRole.cs",
+    "sha256": "5f2087ff32a448f8e53e93f2e8dd6aa6a0e636215fcbfb27beb40148af25d397",
+    "bytes": 183
+  },
+  {
+    "path": "src/LogisticsERP.Data/LogisticsERP.Data.csproj",
+    "sha256": "88abe64907541a515c723547f4b46d28499abd9b30c64f9cf1e7438f642e8c86",
+    "bytes": 604
+  },
+  {
+    "path": "src/LogisticsERP.Data/LogisticsErpDbContext.cs",
+    "sha256": "15866c03f182306197858f06b45bfe5ac12d6398c7b5d628e9e8e70a59a49bb6",
+    "bytes": 8627
+  },
+  {
+    "path": "src/LogisticsERP.Data/Repositories/EfActionExcelRepository.cs",
+    "sha256": "4507680ee3fe3a2ba6288741d7122c67d26dc544075c239aa0bb61aca5212098",
+    "bytes": 33747
+  },
+  {
+    "path": "src/LogisticsERP.Data/Repositories/EfCoreReadRepository.cs",
+    "sha256": "a28f45756b23cdd60b48649eab457bc7d70a897df631ca201a078589a999f6f5",
+    "bytes": 4784
+  },
+  {
+    "path": "src/LogisticsERP.Data/Repositories/EfDetailedReportsRepository.cs",
+    "sha256": "1864442b1e8a00ac6f449a9eb5c3dc08be26d2276121cc38e6191f4b62346186",
+    "bytes": 7107
+  },
+  {
+    "path": "src/LogisticsERP.Data/Repositories/EfMasterDataRepository.cs",
+    "sha256": "7b7d60564c693ad28253a04a23b3541c0d2d9a2a4b3c7ed56172da1665d2cba0",
+    "bytes": 19737
+  },
+  {
+    "path": "src/LogisticsERP.Data/Repositories/EfPlatformRepository.cs",
+    "sha256": "7cf65b8c66eddda67fdf221e4ba25b8b88b93f9e0d1156d7c2945a59469f814e",
+    "bytes": 2775
+  },
+  {
+    "path": "src/LogisticsERP.Data/Repositories/EfPricingImportRepository.cs",
+    "sha256": "2b00c3339afab9b90b1d79233ba4f1a841f58914be3a9f651f41ea56f30ce3c7",
+    "bytes": 9993
+  },
+  {
+    "path": "src/LogisticsERP.Data/Repositories/EfShipmentExcelRepository.cs",
+    "sha256": "8df6f9ee3102725ff7a1f941b3ffe998c857d597b31b79f43c3872f27b2891d6",
+    "bytes": 19906
+  },
+  {
+    "path": "src/LogisticsERP.Data/Repositories/EfTenantRepository.cs",
+    "sha256": "39bd9eb7e68c7247d561444122bc1bd997beea7bb39343975d350a2fe4fe1b0c",
+    "bytes": 5588
+  },
+  {
+    "path": "src/LogisticsERP.Data/Repositories/EfTrackingRepository.cs",
+    "sha256": "498d4cbfc6aff7754cdeb15daa1d7f61715f2c26e6a65686d7c944cd1f0396d0",
+    "bytes": 6203
+  },
+  {
+    "path": "src/LogisticsERP.Data/Security/AdministratorGuard.cs",
+    "sha256": "950f307d74bb4ff0514797086243b7b0d22a90cfac585a15f6513f1ab7ce062f",
+    "bytes": 1634
+  },
+  {
+    "path": "src/LogisticsERP.Data/Security/AuthenticationRepository.cs",
+    "sha256": "4bb014dbe6e7a69ab6f12663f47a383a758cd3c158af1a80f8d81788fee4d062",
+    "bytes": 7981
+  },
+  {
+    "path": "src/LogisticsERP.Data/Security/SecurityRepository.cs",
+    "sha256": "af6018b45bb617f242153e7f3380336b457b0c22f900c1496238c05caaf2d562",
+    "bytes": 8574
+  },
+  {
+    "path": "src/LogisticsERP.Data/Security/UserAdministrationRepository.cs",
+    "sha256": "9e68cdd96020c42351b7ac24211858d52f630405ca37b294070dfa1ba637854e",
+    "bytes": 9387
+  },
+  {
+    "path": "src/LogisticsERP.Data/Workbooks/ActionExcelWorkbook.cs",
+    "sha256": "5f5e3cbc1a34bd701329b1e02848e52177c010941827afdb171c16946d1710b8",
+    "bytes": 3295
+  },
+  {
+    "path": "src/LogisticsERP.Data/Workbooks/GeographyWorkbookWriter.cs",
+    "sha256": "28e207318fce61c37988604dc84fb7e8799925726e5273a98f73c0a7f56cd6c8",
+    "bytes": 2862
+  },
+  {
+    "path": "src/LogisticsERP.Data/Workbooks/MasterWorkbook.cs",
+    "sha256": "1b3baa417c51267175103f11ca4c0a16eadd3f347f97a5957a09d444ca933b61",
+    "bytes": 17274
+  },
+  {
+    "path": "src/LogisticsERP.Data/Workbooks/ReportWorkbook.cs",
+    "sha256": "5e69563d1b53ef600f3892fff2d026c1dbba6f8cceb0ea2fd6c6a2f6aa82a77c",
+    "bytes": 6098
+  },
+  {
+    "path": "src/LogisticsERP.Domain/DatabaseObject.cs",
+    "sha256": "651a6baad1de33b172dd3b4a1f3340d781f9452540d9f73d12253730c8e881ce",
+    "bytes": 174
+  },
+  {
+    "path": "src/LogisticsERP.Domain/LogisticsERP.Domain.csproj",
+    "sha256": "e6fcb8e1e93a724d47a829cffd19d47840a5eb088e9ace43f3a34bbaf1524b07",
+    "bytes": 37
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/app.config.ts",
+    "sha256": "d7770967c663f332d6d75f5561ecb3c6ab0c32cc760e4be05b55106731b16ff6",
+    "bytes": 796
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/app.routes.ts",
+    "sha256": "6e64bb803c8feb5af182cbf283371c3ed8c6c3b3cad5cb02bc7c168193c28120",
+    "bytes": 8968
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/app.ts",
+    "sha256": "b777dbe0ada6ef9a47479336cc65cb28192b5ecd6c90072d8d7c6997f36c390f",
+    "bytes": 204
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/action-excel.spec.ts",
+    "sha256": "5f66d3b08ec0c1a0a20bcbba7133beece907c4047e7e5414e554bc38fdde5ca7",
+    "bytes": 2114
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/action-excel.ts",
+    "sha256": "2660e1eb09a2a45f4df764e689f8c2d54c44ee574504179e648ad8d0d49c10b9",
+    "bytes": 1396
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/api-response.spec.ts",
+    "sha256": "17e1845504171d8f7df363a1ae1305af3e9823cacc292a2abb2b2f0a0c625c6a",
+    "bytes": 2794
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/api-response.ts",
+    "sha256": "fbed133551e233cd8b3fbfa826ef8826552da0f9124d2f974f6dc755eae0ce0a",
+    "bytes": 1463
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/auth.spec.ts",
+    "sha256": "66c91b7ca998861677812cb2812e2ac9e65e7155a07c323c0fb114c5a328cc41",
+    "bytes": 7336
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/auth.ts",
+    "sha256": "5c9a55ed1335a49fdc6cb597648d8e912c70f129b5eb52799ca1390dd93c8854",
+    "bytes": 6356
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/bulk.spec.ts",
+    "sha256": "d7141dc65886affb83d893c636e550e157f93eb862123b8df22dbddf02d1560a",
+    "bytes": 7559
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/cash.spec.ts",
+    "sha256": "382bd82442f44472557addc336009377a3061044573c29b5718f98688e37f0f5",
+    "bytes": 8367
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/cash.ts",
+    "sha256": "ef21c15eba4b88de7b510b855c728a78f3a0a9b0c71f08f91d7bce5044c8923c",
+    "bytes": 7702
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/delivery.spec.ts",
+    "sha256": "2d43646e8c80d8d1b54931d6ff5004a4a7c0513815f2a70f28fd899e47e79283",
+    "bytes": 2572
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/delivery.ts",
+    "sha256": "58af8d665443cf49c7ceccb5e9e708f418a08da2300914b4da9f6ac209ed4ef2",
+    "bytes": 4240
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/finance.spec.ts",
+    "sha256": "c7f28f77d55d1b0eec608a5e4e824e312a45be8a94c9e342fd5b4ee65a4c2431",
+    "bytes": 7510
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/finance.ts",
+    "sha256": "f0917b55e5d87e21d4d83158aff3612c3fe9b7f956412b8462697b6f6be825fa",
+    "bytes": 5667
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/geography.spec.ts",
+    "sha256": "0b545c520533ec0dca944769702061fff05821746a247f1d86aa3fa3ef545b03",
+    "bytes": 2429
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/location-sharing.spec.ts",
+    "sha256": "010d74173ffa940132ba50d84d1a536993ec886b4d62da43b571679fb6efb6dd",
+    "bytes": 1802
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/master-data.spec.ts",
+    "sha256": "603cf340f66fb9e864ac887a070e5ed3919fdf61d07829861a1c35ede78d7b51",
+    "bytes": 4820
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/master-data.ts",
+    "sha256": "580526cff31e9dbc3c277c6425808aaa28f0dabf03163616379acfd57a12d5ac",
+    "bytes": 3868
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/models.ts",
+    "sha256": "f5026fde26dcb5ba5af918805367a090488ef65f71d3045776446d8e4f122d96",
+    "bytes": 3420
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/operations.spec.ts",
+    "sha256": "1f992972fad9371d8483a5e62fb79e582dd0a51cba2d61491a3d8a33f7607352",
+    "bytes": 6548
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/operations.ts",
+    "sha256": "e8ee5bfa85db06265747f7345b7525a4ae6e3245cf825a2cee9531c30bf8519a",
+    "bytes": 4823
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/pricing.spec.ts",
+    "sha256": "5cae69b8dcdf253de476a78ba13a1afe4a7d64ecbd994a218fd9dadf62bf9996",
+    "bytes": 3996
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/pricing.ts",
+    "sha256": "385a443d1e34c6882761fb096fc316b41e50e805cadc6d0087a96dafb347a0e7",
+    "bytes": 4907
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/qr-scanner.spec.ts",
+    "sha256": "71edf08a7f7e8c0c3baf2033dd1361e87c408e064194618b306b11fa8c3aba5d",
+    "bytes": 1061
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/reports.spec.ts",
+    "sha256": "6d5ec41d43b19efba799a7fc2b0e8d0f678f46d1285058e17ab59ecbe17d0c48",
+    "bytes": 4268
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/reports.ts",
+    "sha256": "d010db525cbeff7af2772c7444b7039e42e9faaba2c0eef5738e038cf9ff00d5",
+    "bytes": 11923
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/returns.spec.ts",
+    "sha256": "b343fa714528c397873781224ec05ec3a9e1081851279df662592330d04a428b",
+    "bytes": 10006
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/returns.ts",
+    "sha256": "7a14deb8d4a9deab7ad887715004b3b2f06fca34a5e1af5d0d22eda814e2872a",
+    "bytes": 7136
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/saas.spec.ts",
+    "sha256": "c40d9443de260f683dcab9e7838d7bd4c238c230c615508d5c4c1d9b83b78466",
+    "bytes": 2872
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/shipment-excel.spec.ts",
+    "sha256": "b43de93ea888a5e946fd800871c40e816ff9b0189be0005d4721db8786be2214",
+    "bytes": 2146
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/shipment-excel.ts",
+    "sha256": "1a0fdb1f3e76664c5fb1f6f728ce81de12fa0226c5b9d27ee417a01035db842d",
+    "bytes": 1433
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/shipment-tools.spec.ts",
+    "sha256": "593fa2c342bd78579efeee4fcfa50917dd524ee25a16bf8976d1d0eda7d889d1",
+    "bytes": 1143
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/shipment-tools.ts",
+    "sha256": "23e03b3b6b00109de43a1f6cad91f4d3e754de35b02dab8003b740e25b8ed189",
+    "bytes": 2178
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/user-administration.spec.ts",
+    "sha256": "03b412c20db688e84b8382a00b22a05ce4a229d02dc047e95a80c035e95970e4",
+    "bytes": 5129
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/core/user-administration.ts",
+    "sha256": "637ff3b26d48721870acbb1895ee3678b1362021c1164c664378981c44b43faa",
+    "bytes": 7686
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/access-denied.ts",
+    "sha256": "6ee4306ce2f7bb432629aecf340b9e442e99db8e9bce998172de8760217b00bb",
+    "bytes": 508
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/bulk-operations.ts",
+    "sha256": "23bc56d338b82f04cf59a5c833fabed502127c1cb16818b9ac6139770d6f9fe2",
+    "bytes": 19680
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/cash-collections.ts",
+    "sha256": "ffff603d93bc5b3bfb3c21ad41f606e94eee4d2c62ecac23fe3cbf9804d3037a",
+    "bytes": 16130
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/cash-handovers.ts",
+    "sha256": "17157b57b8effb7e7349462a6506787cd123c1936bedfc731925e2e0d0db6780",
+    "bytes": 23834
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/company-branding.ts",
+    "sha256": "5422496ebc7a9e1a44a4eca51f57d6ec0e53f832e81e31c1620c4302335d0200",
+    "bytes": 4173
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/courier-locations.ts",
+    "sha256": "ba4d62ed9926da7cff5bdd1188c8bcb3eebd725d6537191afc6be4ed315d57ff",
+    "bytes": 2042
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/dashboard.ts",
+    "sha256": "d5e389e12b6ad5525ea0fa8cd27176afa16fc83b6481ed7ee79b809f284302a7",
+    "bytes": 12205
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/delivery-workflow.ts",
+    "sha256": "6ed28f4bbb8f2b88303e938b1ba77095b1b98883d6437a84e30b64e7f5ad36b7",
+    "bytes": 21434
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/finance-workflow.ts",
+    "sha256": "6707f2f23177ab60759cf5122045a6f02a7ec3023858daad0290e6fed9d35e94",
+    "bytes": 31459
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/geography.ts",
+    "sha256": "df173eb065be524126414f21a85b4372c3752462d4451a1e21a6db18e85728d8",
+    "bytes": 7526
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/login.ts",
+    "sha256": "75913ea78a75686fcfa38f40e42d7f7cf32caf0de5bc1d2b3c3fed686b8dbd7b",
+    "bytes": 6172
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/master-data.ts",
+    "sha256": "1d8da807125c58567226351fdbb2fd210b072e20c588795107474af77889f8e3",
+    "bytes": 22305
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/party-portal.ts",
+    "sha256": "899bf5a12f20136bf4ae5b164915209194d6f557b79fbffc3f2369cc86116f18",
+    "bytes": 6235
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/platform.ts",
+    "sha256": "0258b25e9ef637e8c4c6aad7823511ed40a56cd42169b20aaf68d4200cde55aa",
+    "bytes": 5661
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/pricing.ts",
+    "sha256": "da64c494ecd12a558343b94b0957a86d7ce7c8b15385d82f2135eb5f692272a5",
+    "bytes": 19181
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/profile.ts",
+    "sha256": "30655bbff4831fe643393d48d74828b284eb2086725ca4398686932c5c8ccedf",
+    "bytes": 4914
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/reports.ts",
+    "sha256": "055a45d71578b0f7babafb9312d7469b64d7f33497d790dd37477d7337b13086",
+    "bytes": 17630
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/returns-workflow.ts",
+    "sha256": "d3dac063064cab812e857e9505cd3c1f2da5a5897f461821355f64a201a34278",
+    "bytes": 29876
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/shell.ts",
+    "sha256": "75d42006cb1c4d64f93ae7db3c110c8ac535e8540d0e1fd5652b8d44d1ac9284",
+    "bytes": 15841
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/shipment-create.ts",
+    "sha256": "8e9a7f3e2a9b3b6a45649f4d859954068d78ec5e234028aa3c274b789b9119ad",
+    "bytes": 12288
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/shipment-detail.ts",
+    "sha256": "0a01b2b1f7448ea6499fc6a7b7fb677bbd8b9ce7d65d2dc5cdc4e52c3ef7e98b",
+    "bytes": 5699
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/shipment-print.ts",
+    "sha256": "a5aa8f40af61aadf2042babd8b74d3936ba04a49e2164b941ae0b920bfdd0db2",
+    "bytes": 5995
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/shipment-workbench.ts",
+    "sha256": "e5a6788a9a3fb7b2b8709d25e70eff64c53140e2f577c7174204ff1e254ae385",
+    "bytes": 13516
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/shipments.ts",
+    "sha256": "83d33de010ff1cdfb874ac69f0d33ab56c46dd3f804f5ad0d46a84c04bbcd072",
+    "bytes": 7070
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/pages/user-administration.ts",
+    "sha256": "07cf3d43b721b289785e700a38ee9bb8286b88a667eec495630e2a874ff4d756",
+    "bytes": 21173
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/shared/action-excel.ts",
+    "sha256": "5b7db31420771d0a02d45d9a740b0a500ae15dffdc3d046c676b6cc32882607b",
+    "bytes": 8948
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/shared/icon.ts",
+    "sha256": "12c0ac4a46886c2dca9f3687c47b0746dd94ac14bd30cd30a98f7a57e392cbe5",
+    "bytes": 1550
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/shared/location-sharing.ts",
+    "sha256": "7a60534ef5b4ac759cf8f10f6d312218773928b9378a4222c6c0840aedf25b41",
+    "bytes": 3266
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/shared/master-multi-select.ts",
+    "sha256": "358e84d9bfc2ef00d749e770ed2257ad9dbeaca00ae1af77c3a927e5549dc0dd",
+    "bytes": 2281
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/shared/party-binding.ts",
+    "sha256": "72849c47ea5d8d9d7e47a524f44ce2fbba2d74c45d0d6eb59231ec678479932a",
+    "bytes": 4031
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/shared/qr-scanner.ts",
+    "sha256": "887152bbc21fe54a67bb560c43af3b07f116a3bfa800c6d10d4577f3d9144784",
+    "bytes": 3056
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/shared/shipment-excel.ts",
+    "sha256": "3025383d72360b14400ba7eddb46aa3b5ee0bb1b8daf04eba90d77479d771411",
+    "bytes": 10993
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/shared/shipment-picker.ts",
+    "sha256": "218e29ec6da2adf1c2ff1d7ecd5c6024c4ee82b7c53b273865c7c021c6ad2457",
+    "bytes": 16899
+  },
+  {
+    "path": "frontend/LogisticsERP.Web/src/app/shared/shipment-tracking.ts",
+    "sha256": "7dcd02456afbcae9a8fec3ade0874bb2d696ce6b71a886f619d1ee5da996c264",
+    "bytes": 2042
+  },
+  {
+    "path": "database/Phase10_Delivery_Deployment.sql",
+    "sha256": "0697aecc2fb2c4ce41cfe978bc129bc23fd380efea7d62d02fa7d692e7a5c87c",
+    "bytes": 6821
+  },
+  {
+    "path": "database/Phase11_Collections_Deployment.sql",
+    "sha256": "1dbc39cc288c2a1418b91f4f16be69f9278f08606fe0475131a9e8738b6a07c0",
+    "bytes": 22471
+  },
+  {
+    "path": "database/Phase12_Returns_Deployment.sql",
+    "sha256": "05a16648926179648fc51675ef3987012b7b9f2d69c2809e79a23940f9e191fd",
+    "bytes": 10030
+  },
+  {
+    "path": "database/Phase13_ShippingFees_Deployment.sql",
+    "sha256": "5725dba9de04819fcce8d1e266af4d4971b1f65ffa10b05af966a615c244e49b",
+    "bytes": 38871
+  },
+  {
+    "path": "database/Phase14_Finance_Deployment.sql",
+    "sha256": "242bfcfb170439280308ce9612eb28fe919a990e5307d42c1d4774c3841fa731",
+    "bytes": 29544
+  },
+  {
+    "path": "database/Phase15_FinancialReporting_Deployment.sql",
+    "sha256": "aeb32f078b4b53e436a334c1f26b23c8f1901d928a546f7e264c3d98855cfe03",
+    "bytes": 19821
+  },
+  {
+    "path": "database/Phase16_FinanceSupport.sql",
+    "sha256": "296e9264c4d36d4e03b294cbe439d49a87043f83a06e7ffff6e4faf9e82b8402",
+    "bytes": 40763
+  },
+  {
+    "path": "database/Phase16_PostDeliveryReturns_Deployment.sql",
+    "sha256": "6131721793d43574f6c326d30aceb59533144b863c502f1bda3c87c441fcb274",
+    "bytes": 26524
+  },
+  {
+    "path": "database/Phase16_ReportingSupport.sql",
+    "sha256": "8307788e632ed160bbdb38c686f3318ec2a386283988c113ebf69600379fd1ad",
+    "bytes": 22292
+  },
+  {
+    "path": "database/Phase17_AssignmentCancel.sql",
+    "sha256": "09ffc35854c5429d004aa2bbf14721b0792911a0157c5ae8f51d54717993a755",
+    "bytes": 4699
+  },
+  {
+    "path": "database/Phase17_AssignmentRecovery.sql",
+    "sha256": "b10484968af45d2152879f34e6abc2f70da82618ed361862904304f2441b8147",
+    "bytes": 13857
+  },
+  {
+    "path": "database/Phase17_DeliverySchedule.sql",
+    "sha256": "7b5ac4db2f73348ffb44f249d66a642d0f165ec6a68c7f250289240e1c622d97",
+    "bytes": 7335
+  },
+  {
+    "path": "database/Phase17_FinanceSupport.sql",
+    "sha256": "4c838700b3376753225b8584db0c37ef75e67328e7f4f6312b64d30a59ef29df",
+    "bytes": 40817
+  },
+  {
+    "path": "database/Phase17_PostReturnRecovery.sql",
+    "sha256": "56a66f2a3f3b1bd25b7a07cd3ea3c298c156f1247640b5d69e9f098043796ac5",
+    "bytes": 28369
+  },
+  {
+    "path": "database/Phase17_ShipmentOperations.sql",
+    "sha256": "6a3be03c26ab209cfb9151f0f99f9a0476eb18927e143f0266342ef58a2a543b",
+    "bytes": 7276
+  },
+  {
+    "path": "database/Phase18_PartyAccountBinding.sql",
+    "sha256": "8161198752270b4af56aefccaaa9e790bc31eb6caa245d676326ae22b731f585",
+    "bytes": 18938
+  },
+  {
+    "path": "database/Phase19_OperationsReports.sql",
+    "sha256": "7b3c1238756944c8a870ea2acffe8c5ebaca0359125c78abe52147eb99a796e8",
+    "bytes": 10937
+  },
+  {
+    "path": "database/Phase20_OperationsExport.sql",
+    "sha256": "b350da3c17969cc5a9bb56979d2ba13764b25f648b27dcdc987a31e0841b1c99",
+    "bytes": 11680
+  },
+  {
+    "path": "database/Phase21_WaitingReports.sql",
+    "sha256": "b3a82a6497f19315c3cd6bb33d6c008c4ef86d1d90e90888748e1d2cab997619",
+    "bytes": 16891
+  },
+  {
+    "path": "database/Phase22_LifecycleFixes.sql",
+    "sha256": "ad1fa58010be9ececab49cb52281f973bd7fde9397a890b8e96f836c675f9061",
+    "bytes": 55877
+  },
+  {
+    "path": "database/Phase23_SecurityBranchAccess.sql",
+    "sha256": "0744eaae30f79dee97ad2b94e7e633457037bd04cac6fef3e1c1a9ed41046f2c",
+    "bytes": 13011
+  },
+  {
+    "path": "database/Phase24_SelectedShipmentSettlements.rollback.sql",
+    "sha256": "877beb085a0e427094b8d3c78bc21793502acf2008544a300c7c6f5915d61dc5",
+    "bytes": 7833
+  },
+  {
+    "path": "database/Phase24_SelectedShipmentSettlements.sql",
+    "sha256": "9ff089e83381949fae118e43b09469e689eddc1385ba8570ed027204fcefa108",
+    "bytes": 8873
+  },
+  {
+    "path": "database/Phase2_Auth_Deployment.sql",
+    "sha256": "daa2ba740fc84b061dd08e09261fa57818ca934bf2efefa0b50c7c8f983257de",
+    "bytes": 6078
+  },
+  {
+    "path": "database/Phase3_CoreManage_Deployment.sql",
+    "sha256": "513cc73d6f0440fbae1baa5d96934703e2defd094fd1e0973fd906e42d124b39",
+    "bytes": 760
+  },
+  {
+    "path": "database/Phase3_CoreRead_Deployment.sql",
+    "sha256": "94ede9ae1d01374ad284f178c101fa2e94d06e4a5317f796f3a1e6b7d8ef9f1d",
+    "bytes": 1293
+  },
+  {
+    "path": "database/Phase4_Parties_Deployment.sql",
+    "sha256": "e83a5e01aefafd2a83b5ff70404162fcf5729fac4f27011ff3a0caa163946905",
+    "bytes": 1539
+  },
+  {
+    "path": "database/Phase5_Pricing_Deployment.sql",
+    "sha256": "cc455f8594367d2d804cb8b654a50664ad908f2199099e26e25e305eb4c9cf18",
+    "bytes": 791
+  },
+  {
+    "path": "database/Phase6_Shipments_Deployment.sql",
+    "sha256": "a0b934ec5a9102bffb6675e4b495601fd49e3abb6e4734f8fcd601ea49433ec7",
+    "bytes": 6702
+  },
+  {
+    "path": "database/Phase7_Receiving_Deployment.sql",
+    "sha256": "e4ef17386b46219de5c2c306c031a831dc6cf243464561a738b21057f1ff87ab",
+    "bytes": 11644
+  },
+  {
+    "path": "database/Phase8_Sorting_Deployment.sql",
+    "sha256": "487b1dec682c18cc09b40bba23996c825be059b7d32d0e01bede0e8815b19be9",
+    "bytes": 5993
+  },
+  {
+    "path": "database/Phase9_Assignments_Deployment.sql",
+    "sha256": "c5ee0963a9de46ec74c5a51a361137b2c2410fdd83672683fcfe786448fb12a6",
+    "bytes": 12319
+  },
+  {
+    "path": "database/Upgrade-QrTracking.sql",
+    "sha256": "32808aa52e9de4df7ed3ac3e955b5c7e423bdce6001c39e874703715a7a07406",
+    "bytes": 16333
+  },
+  {
+    "path": "database/Upgrade-SaaS.sql",
+    "sha256": "2e11e539de73b5f8f9fb23a2072631ca616a77d5e9efa193e3d9a101b28a67fb",
+    "bytes": 2979
+  },
+  {
+    "path": "database/upgrade-to-work/Phase10_Delivery_Deployment.sql",
+    "sha256": "ce8010fff613c3542e8ad15cc8f33016df04209f9cc29feb991c8db9692bef7d",
+    "bytes": 6905
+  },
+  {
+    "path": "database/upgrade-to-work/Phase11_Collections_Deployment.sql",
+    "sha256": "539ad2c125e467d21ee42cc2263b596f1bd40cc1789f70853a17c9c465a2df42",
+    "bytes": 22555
+  },
+  {
+    "path": "database/upgrade-to-work/Phase12_Returns_Deployment.sql",
+    "sha256": "7fc4e36664871d15e5edb0919d9b8116f3c47f7d1e0e0509b5b5d9d0279f4e9c",
+    "bytes": 10114
+  },
+  {
+    "path": "database/upgrade-to-work/Phase13_ShippingFees_Deployment.sql",
+    "sha256": "bc7a634e2f5c99c8a33cc3b59a608bc8b995cc997386652809640b76622367c6",
+    "bytes": 38955
+  },
+  {
+    "path": "database/upgrade-to-work/Phase14_Finance_Deployment.sql",
+    "sha256": "2d3d5450e405a50017cf3b57d8c9d944effb4bae052be2f29b079d6d2a76d979",
+    "bytes": 29617
+  },
+  {
+    "path": "database/upgrade-to-work/Phase15_FinancialReporting_Deployment.sql",
+    "sha256": "71a9a972b59eac10534a6c33b8d7f5de2285d81cb1a3a17d15568bfce136c45f",
+    "bytes": 19894
+  },
+  {
+    "path": "database/upgrade-to-work/Phase16_FinanceSupport.sql",
+    "sha256": "bd010e374f0d63c747a14dc654fe42e470ae4512bd0e4385536a3f1085dec3ba",
+    "bytes": 40836
+  },
+  {
+    "path": "database/upgrade-to-work/Phase16_PostDeliveryReturns_Deployment.sql",
+    "sha256": "da6816d0cd78069c30be118daf2853ca58963e43839dac339c73de75965ca0ba",
+    "bytes": 26597
+  },
+  {
+    "path": "database/upgrade-to-work/Phase16_ReportingSupport.sql",
+    "sha256": "3109c94b56aa589a1ae4db2672dba90bb994166508bba027e74a0e8795225d2f",
+    "bytes": 22365
+  },
+  {
+    "path": "database/upgrade-to-work/Phase17_AssignmentCancel.sql",
+    "sha256": "f6cfc80382f7526cbd16cfb3076565e99283bb9195f39904d3e25a3c775ba7f2",
+    "bytes": 4772
+  },
+  {
+    "path": "database/upgrade-to-work/Phase17_AssignmentRecovery.sql",
+    "sha256": "afe70e14b920cdd73222af5bcef544b60c1a252183fd52f9faf9f4035ba838dc",
+    "bytes": 13930
+  },
+  {
+    "path": "database/upgrade-to-work/Phase17_DeliverySchedule.sql",
+    "sha256": "04dbca7207018b620247a5320ec21243be93fca3f44be16e35f40b1e681bf5e3",
+    "bytes": 7408
+  },
+  {
+    "path": "database/upgrade-to-work/Phase17_FinanceSupport.sql",
+    "sha256": "0fc98d5a0baab7524986b1cee15682083d4ff376bbad82d13d4eaa2ab9ae96e8",
+    "bytes": 40890
+  },
+  {
+    "path": "database/upgrade-to-work/Phase17_PostReturnRecovery.sql",
+    "sha256": "d28cda8d4e784416c413730441ae2a5d1e0dfa79bb1c8ad9afe17e1900fe0081",
+    "bytes": 28431
+  },
+  {
+    "path": "database/upgrade-to-work/Phase17_ShipmentOperations.sql",
+    "sha256": "37efae6a61415652189786357f36aaf508f8700a7284b0528b944ba8fcfbc0dc",
+    "bytes": 7349
+  },
+  {
+    "path": "database/upgrade-to-work/Phase18_PartyAccountBinding.sql",
+    "sha256": "60db7498e02c49523c9cf55a0a3c53fc9af8bd15d74ab6a5e4031bf361bb986f",
+    "bytes": 19011
+  },
+  {
+    "path": "database/upgrade-to-work/Phase19_OperationsReports.sql",
+    "sha256": "85e89ee715f26d7b9690778f3a676c431c0d72ec14a8be48d84f4c2fca1fc8df",
+    "bytes": 11010
+  },
+  {
+    "path": "database/upgrade-to-work/Phase20_OperationsExport.sql",
+    "sha256": "b967e8cfa3c42c75094be1bbad226d04a4c74dbbf6bb5066bea8b88298486564",
+    "bytes": 11753
+  },
+  {
+    "path": "database/upgrade-to-work/Phase21_WaitingReports.sql",
+    "sha256": "ffb259f70009dae6a2454a614de934ed4d94aaccc08b47a1618594394978538d",
+    "bytes": 16964
+  },
+  {
+    "path": "database/upgrade-to-work/Phase22_LifecycleFixes.sql",
+    "sha256": "98eae9d16dc4cf4f4425bbf60f8d19c6b7b4db625730790a50d902d1f3c98491",
+    "bytes": 55950
+  },
+  {
+    "path": "database/upgrade-to-work/Phase23_SecurityBranchAccess.sql",
+    "sha256": "5dd5374668c1293e1acd60d76bda8625ec8f87f991280e018272e504eea4b7bb",
+    "bytes": 13084
+  },
+  {
+    "path": "database/upgrade-to-work/Phase2_Auth_Deployment.sql",
+    "sha256": "9470d33ad3b33d20675bcf8ad6d3aeee657995a430f7a673b7bed9f5d640db75",
+    "bytes": 6162
+  },
+  {
+    "path": "database/upgrade-to-work/Phase3_CoreManage_Deployment.sql",
+    "sha256": "1d5b4ff9a89b259c730d74ceeb88ce9fca487292353cbedd58e963f07ec7fe78",
+    "bytes": 844
+  },
+  {
+    "path": "database/upgrade-to-work/Phase3_CoreRead_Deployment.sql",
+    "sha256": "853fcd205248d0e1231759e7dfbedfda5fa0a1425dfe3e732e00e45b25abe906",
+    "bytes": 1377
+  },
+  {
+    "path": "database/upgrade-to-work/Phase4_Parties_Deployment.sql",
+    "sha256": "f9527e17005e548ce112134e9d75657c52c47c6a41e8d68cfd87d03799e4984c",
+    "bytes": 1623
+  },
+  {
+    "path": "database/upgrade-to-work/Phase5_Pricing_Deployment.sql",
+    "sha256": "beb5b55b0789bc44aaeadbd6dd164237ea4496a87d68a9ad804a59fb4f7ad802",
+    "bytes": 875
+  },
+  {
+    "path": "database/upgrade-to-work/Phase6_Shipments_Deployment.sql",
+    "sha256": "cefa564628e145f468e51af8253e88e070e52fbf01045ef7bb585f6c381a6042",
+    "bytes": 6786
+  },
+  {
+    "path": "database/upgrade-to-work/Phase7_Receiving_Deployment.sql",
+    "sha256": "722bae1f967dd2c27aeca6201cbc1c77bcec6ecaeb74bdc2b6b893316636d9ce",
+    "bytes": 11728
+  },
+  {
+    "path": "database/upgrade-to-work/Phase8_Sorting_Deployment.sql",
+    "sha256": "a04899ca013cd8a2dad6bef86c440710896fcddea85f6238edfac0f9bc4e6e32",
+    "bytes": 6077
+  },
+  {
+    "path": "database/upgrade-to-work/Phase9_Assignments_Deployment.sql",
+    "sha256": "5bbbec8159eb83006cba648a16ed50cd405c2f2947d0d5a7d82656110db71d75",
+    "bytes": 12403
+  }
+]

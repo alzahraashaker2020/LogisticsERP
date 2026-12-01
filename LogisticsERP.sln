@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogisticsERP.Api", "src\LogisticsERP.Api\LogisticsERP.Api.csproj", "{74101E06-C6C5-4072-A99B-6D9FFD34E2F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogisticsERP.Application", "src\LogisticsERP.Application\LogisticsERP.Application.csproj", "{873DC5A1-E587-42EA-A557-9110CDF2F9CB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogisticsERP.Domain", "src\LogisticsERP.Domain\LogisticsERP.Domain.csproj", "{8CADF48D-869F-4991-94BE-8570637C6E12}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogisticsERP.Data", "src\LogisticsERP.Data\LogisticsERP.Data.csproj", "{3590D549-1065-42E6-A191-977F9087C5AC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogisticsERP.Tests", "tests\LogisticsERP.Tests\LogisticsERP.Tests.csproj", "{36C8091E-2A4D-4D3F-95AC-0C858594DBFA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{74101E06-C6C5-4072-A99B-6D9FFD34E2F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74101E06-C6C5-4072-A99B-6D9FFD34E2F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74101E06-C6C5-4072-A99B-6D9FFD34E2F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74101E06-C6C5-4072-A99B-6D9FFD34E2F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{873DC5A1-E587-42EA-A557-9110CDF2F9CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{873DC5A1-E587-42EA-A557-9110CDF2F9CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{873DC5A1-E587-42EA-A557-9110CDF2F9CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{873DC5A1-E587-42EA-A557-9110CDF2F9CB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CADF48D-869F-4991-94BE-8570637C6E12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CADF48D-869F-4991-94BE-8570637C6E12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CADF48D-869F-4991-94BE-8570637C6E12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CADF48D-869F-4991-94BE-8570637C6E12}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3590D549-1065-42E6-A191-977F9087C5AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3590D549-1065-42E6-A191-977F9087C5AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3590D549-1065-42E6-A191-977F9087C5AC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3590D549-1065-42E6-A191-977F9087C5AC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36C8091E-2A4D-4D3F-95AC-0C858594DBFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36C8091E-2A4D-4D3F-95AC-0C858594DBFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36C8091E-2A4D-4D3F-95AC-0C858594DBFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36C8091E-2A4D-4D3F-95AC-0C858594DBFA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
